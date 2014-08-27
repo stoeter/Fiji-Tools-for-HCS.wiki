@@ -7,7 +7,7 @@
 <br>
 a) follow the instructions below... (=> Select Update Site from Fiji)
 <br>
-b) How to add update site in Fiji? (old instruction page)
+b) How to add update site in Fiji? [[(old instruction page)|How-to-add-an-update-site-in-Fiji]]
 <br>
 c) general description on how to add update sites on [Fiji website](http://fiji.sc/How_to_follow_a_3rd_party_update_site)
 <br>
