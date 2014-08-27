@@ -5,16 +5,18 @@
 * [Download the latest Fiji version](http://fiji.sc/Downloads) and install it on your computer.
 * Add the update site for Fiji-Tools-for-HCS:
 <br>
-a) 
+a) follow the instructions below... (=> Select Update Site from Fiji)
 <br>
-b) general description on how to add update sites on [Fiji website](http://fiji.sc/How_to_follow_a_3rd_party_update_site)
-
-
-This is still under heavy construction
-
+b) How to add update site in Fiji? (old instruction page)
 <br>
-== Access ==
+c) general description on how to add update sites on [Fiji website](http://fiji.sc/How_to_follow_a_3rd_party_update_site)
 <br>
-Feel welcome to contact us (stoeter at mpi-cbg.de) if you want to contribute to this project, have suggestions, found bugs, or want to be able to edit the wiki (please login and notify stoeter at mpi-cbg.de so that editing permissions can be given). 
+
+== Select Update Site from Fiji  ==
+<br>
+
+This is still under heavy construction and will work after the new Fiji account is set up!!
+<br>
+refer to b) for now
 
 <br>
