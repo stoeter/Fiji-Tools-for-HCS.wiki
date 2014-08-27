@@ -1,42 +1,34 @@
-== Set up the TDS update site in your Fiji installation<br>  ==
+== How to add update site in Fiji? ==
 
-*get the latest [http://fiji.sc/Fiji Fiji] version installed or update your Fiji installation
-**for Fiji users: how to install TDS update site
-**for developers: how to upload scripts/plugins to TDS update site (or even create your own update site)
-<br>
+Following this description you will enable Fiji to use the 'Tools-for-HCS' as plugins.
 
-===How to update Fiji and get the macros/plugins from TDS (MPI-CBG)===
-
-*this is for Fiji users
 *go to the menue 'Help' and the Update Fiji command
 [[Image:Fiji_UpdateFiji.png‎|300px]]
-
 <br>
-*click the button 'Manage update site' to add the TDS update site
+*click the button 'Manage update site' to add the 'Tools-for-HCS' update site
 [[Image:Fiji_UpdateFijiAdvandedMode.png|800px]]
-
 <br>
-*click 'Add' and enter any name for the TDS update site
+*click 'Add' and enter any name for the 'Tools-for-HCS' update site
 *enter URL: <pre>http://sites.imagej.net/TDS/</pre>
-*if you want to develop and upload plugins or scripts then enter Host: <pre>webdav:TDS</pre>
 *click somewhere and then 'Close'
 [[Image:Fiji_AddUpdateSite.png|700px]]
 
 <br>
-*you should see now TDS scripts or macros to be updated
+*you should see now 'Tools-for-HCS'/'TDS' scripts or macros to be updated
 *click 'Apply Changes'
 *to apply the updates go to 'Help'->'Refresh Menues'... or restart Fiji
 [[Image:Fiji_RefreshMenues.png|250px]]
 
 <br>
-*the new installed TDS macros/plugins can be accessed via 'Plugins'->'TDS macros'
+*the new installed 'Tools-for-HCS'/'TDS' macros/plugins can be accessed via 'Plugins'->'TDS macros'
 [[Image:Fiji_PluginsMacroTDS.png|350px]]
 
 <br>
 
-===How to upload macros/plugins for Fiji to TDS (MPI-CBG) update site===
+== How to upload macros/plugins for Fiji to 'Tools-for-HCS'/'TDS' (MPI-CBG) update site ==
 
 *this is for Fiji developers (macros or plugins)
+*send an email to stoeter at mpi-cbg.de and I will explain the access
 
 *copy the script/macro (.ijm) that you developed here: <pre>../Fiji.app/plugins/Scripts/Plugins/TDS macros/</pre>
 *make scripts available in the menue go to 'Help'->'Refresh Menues'... or restart Fiji (see above)
@@ -50,7 +42,7 @@
 
 <br>
 *Select your scripts and change 'Local-only' to 'Upload it'
-*click 'Upload to server' and enter password (use TDS standard password or ask stoeter@mpi-cbg.de)
+*click 'Upload to server' and enter password (use password or ask stoeter at mpi-cbg.de)
 [[Image:Fiji_UploadRemoveMacrosPluginsPassword.png‎|300px]]
 
 <br>
