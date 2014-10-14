@@ -1,13 +1,14 @@
-# Macro_Opera_Stack_Montage_for_Fish
+### Macro_Opera_Stack_Montage_for_Fish
 
-***
+* This macro is part of the "Fish_Embryo_Screen" macro set.
+* This macro loads Opera images (.flex) and saves the montage of subsequent fields as .tif files. The macro can handle stacks and up to 4 channels. This macro does optionally an autofluorescence substraction (Ch2-Ch3).
 
-* 1. * This macro is part of the "Fish_Embryo_Screen" macro set.
-* 1. * This macro loads Opera images (.flex) and saves the montage of subsequent fields as .tif files. The macro can handle stacks and up to 4 channels. This macro does optionally an autofluorescence substraction (Ch2-Ch3).
-## Configuration
+### Configuration
+under construction
 
-## Issues
+### Issues
+* RGB only works for Ch1 -> red, Ch2(w/o subtraction) -> green
 
-## Latest changes
-### second release 14-10-2014:
+### Latest changes
+#### second release 14-10-2014:
 release with start of Fiji-Tools-for-HCS
