@@ -1,7 +1,6 @@
 ##Welcome to the Fiji-Tools-for-HCS wiki!
 
 ### Purpose
-
 This wiki supports the documentation of Fiji macros and plugins that have been created to process and analyse images that are come from automatic microscopes and/or need some automated processing. This page was created by [MPI-CBG](http://mpi-cbg.de) staff [HT-TDS](http://www.mpi-cbg.de/facilities/profiles/ht-tds.html) and is open to host all useful tools in the field of high-content screening (HCS). 
 
 ### Installation
@@ -9,22 +8,21 @@ To use the Fiji-Tools-for-HCS you need to install Fiji with the update site 'Fij
 Installation details [[here...|How-to-install-the-Fiji-Tools-for-HCS-in-Fiji]]
 
 ### Content Overview
-The macros "Fiji-Tools-for-HCS" are sorted into categories. Details you will find on each macro wiki site.<br>
+Currently, all tools are Fiji macros and suppose to run with the latest version of Fiji. Plugins might be developed later. The macros "Fiji-Tools-for-HCS" are sorted into categories. Details you will find on each macro wiki site.<br>
  
-**Fish Embryo Screen**
-* [[Opera Stack Montage for Fish|Macro-Opera-Stack-Montage-for-Fish]]
-* [[Macro Segment2D in ROI|Macro-Segment2D-in-ROI]]
-* [[Macro Select ROI for Segmentation|Macro-Select-ROI-for-Segmentation]]
+**Automated Microscope Tools**
+* [[ArrayScan RGB merger|Macro-ArrayScan-RGB-merger]]
+* [[Opera RGB merger|Macro-Opera-RGB-merger]]
 
-**Fish Embryo Screen**
-* [[Opera Stack Montage for Fish|Macro-Opera-Stack-Montage-for-Fish]]
-* [[Macro Segment2D in ROI|Macro-Segment2D-in-ROI]]
-* [[Macro Select ROI for Segmentation|Macro-Select-ROI-for-Segmentation]]
+**File Conversion**
+* [[Leica .lsm to .tif|Macro-Leica-.lsm-to-.tif]]
+* [[Olympus .oib to .tif|Macro-Olympus-.oib-to-.tif-]]
 
-**Fish Embryo Screen**
+**[[Fish Embryo Screen|Fish-Embryo-Screen]]**
 * [[Opera Stack Montage for Fish|Macro-Opera-Stack-Montage-for-Fish]]
-* [[Macro Segment2D in ROI|Macro-Segment2D-in-ROI]]
-* [[Macro Select ROI for Segmentation|Macro-Select-ROI-for-Segmentation]]
+* [[Segment2D in ROI|Macro-Segment2D-in-ROI]]
+* [[Select ROI for Segmentation|Macro-Select-ROI-for-Segmentation]]
+
 this wiki is under construction
 
 ### Access
