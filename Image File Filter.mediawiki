@@ -11,7 +11,7 @@
 * Images (currently only .tif)
 * For 'ImageFileFilter' enter up to 3 filter texts to include or exclude these from image file list
 * For 'ImageFileFilterRegEx' you need to know how to generate a regular expression for filter file list
-** Help for RegEx ([[http://en.wikipedia.org/wiki/Regular_expression|RegEx]])
+** Help for [http://en.wikipedia.org/wiki/Regular_expression RegEx]
 
 === The Fiji Macros ===
 * These macros contain the Image File Filter Functions:
