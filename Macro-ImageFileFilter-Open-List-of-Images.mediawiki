@@ -1,42 +1,41 @@
 == Macro_ImageFileFilter_Open_List_of_Images ==
-* This macro is part of the "ImageFileFilter" macro set.
-* This macro loads Opera images (.flex) and saves the montage of subsequent fields as .tif files. The macro can handle stacks and up to 4 channels. This macro does optionally an auto-fluorescence subtraction (Ch2-Ch3).
+* This macro is part of the "[[Image File Filter|Image-File-Filter]]" macro set.
+* This macro helps to process a set of images spread amount many images and subfolders
+** all subfolders are searched for files
+** image files can be filtered for their extension
+** the list of image files can be filtered for certain text within the image file path
+** the can macro display the filter lists so that the user can trouble shoot the filters
+* Helpful for to open small subset of large image file list (e.g. from CellProfiler…)
+* Helpful for to open subset of images distributed among many subfolders (e.g. BD Pathway)
+* Copy/paste section "Functions" from macros and re-use 'ImageFileFilter' section for your own macro to process automatically many selected images 
 
 === Configuration ===
 # Start the macro in Fiji under Plugins-> Tools for HCS->Fish Embryo Screen-> 
-# Macro Opera Stack Montage for Fish
-# Select the folder of Opera images (.flex; measurement folder!) [[Image: Macro_Opera_Stack_Montage_for_Fish_Input.png|Choose Input”]]
-# Select the folder for result image (therein three subfolder will be generated) [[Image: Macro_Opera_Stack_Montage_for_Fish_Output.png|Choose Output”]]
-# Dialog “Conditions” [[Image:Macro_Opera_Stack_Montage_for_Fish_Dialog_1.png|Dialog “Conditions”]]
-## Specify the image format from Opera. Fields have to be acquired in the order of appearance in the Montage (first columns, then rows) see details [[here|Fish Embryo Screening#Setting Sublayout for Opera]]
-## Adjust numbers of images in Z, absolute number of fields per well, number of channels
-## Specify how to built the montage, e.g. 2 by 2 (note: row = y-, column = x-direction in image)
-## Check if background subtraction (see below) should be done and image will be rotated (counter-clockwise, to correct Opera internal rotation)
-## If checked auto-fluorescence channel (third channel = ‘Channel 2’) will be subtracked from second channel (‘Channel 1’)
-## check if RGB png images should be saved 
-# If background subtraction is chosen the dialog “Background subtraction parameters” will open [[Image:Macro_Opera_Stack_Montage_for_Fish_Dialog_2.png|“Background subtraction parameters”]]
-## Rolling ball background subtraction will be applied (smaller radius for small objects, bigger radius for big objects)
-## Enter radius for each channel (enter a 0 to not apply for a channel) 
-# If auto-fluorescence subtraction is chosen then dialog “Subtraction of auto-fluorescence image” will open [[Image:Macro_Opera_Stack_Montage_for_Fish_Dialog_3.png|“Subtraction of auto-fluorescence image”]]
-## Select channel that will be subtracted (e.g ‘2.0’ = ‘Channel 2’ = third channel)
-## Select channel from which auto-fluorescence will be subtracted 
-# Window ‘Array’ and a dialog “Action Required” will open [[Image:Macro_Opera_Stack_Montage_for_Fish_fileList.png|“Array_ Action Required”]]
-## Window ‘Array’ displays the files found
-## If you are done with the file list, press ‘OK’ to go on or ‘Escape’ to stop macro
-# File by file will be opened, re-arranged to a montage; this will be saved:
-## .tif, raw image stacks stitched to montage per channel
-## .tif, Z-projected images stitched to montage per channel
-## .png RBG merge of channels
-# Don’t click on any window, let Fiji run through the data!
-# All parameters set in the script and the files that are saved will be printed in log window and a log file (.txt) with time stamp will be saved in result folder
+# Macro ImageFileFilter Open List of Images
+# Select the folder to be searched for image files (.tif) [[Image: Macro_ImageFileFilter_Open_List_of_Images_Input.png|Choose Input”]]
+# Dialog “Conditions” [[Image:Macro_ImageFileFilter_Open_List_of_Images_Dialog_1.png|Dialog “Conditions”]]
+## Specify the image format. Currently old .tif is supported for opening file.
+## Up to 3 text filters are allowed ():
+###Type in text to be searched for (e.g. GFP or Well E003)
+### This text will be search in entire file path (= folder and file name)
+### Specify if resulting file list should 'include' text or if file paths containing text should be excluded
+### Note that filters are applied sequentially and list are not additive (e.g. 1) include GFP, 2) include DAPI will not result in a file list containing file paths with GFP and DAPI)
+## If checked all file lists (all, extension filter and up to 3 text filtered lists) will be displayed for trouble shooting
+# The outcome of the filtering process is also printed to the 'Log' window 
+# A user action is required to confirm to open all filter files [[Image:Macro_ImageFileFilter_Open_List_of_Images_Dialog_2.png|Dialog “User Action”]]
+## Don't open too many files at the same time (will take too much time and consumes a lot of memory)
+## If you don't won't to proceed press 'Escape' (ESC) to quit the macro
+Window ‘Array’ and a dialog “Action Required” will open [[Image:Macro_Opera_Stack_Montage_for_Fish_fileList.png|“Array_ Action Required”]]
+# All images will be opened and 'Log' window will contain all file paths for documentation
 
 === Issues ===
-* RGB only works for Ch1 -> red, Ch2(w/o subtraction) -> green
-* Only works for Opera .flex files
+* currently works only for .tif
+* would be nice to have regular expressions allowed
+* would be nice to have additive filtering as well
 
 === Code ===
 The code you can find here.
 link
 
 === Latest changes ===
-* second release 14-10-2014: release with start of Fiji-Tools-for-HCS 
+* first release 28-11-2014: release with start of Fiji-Tools-for-HCS 
