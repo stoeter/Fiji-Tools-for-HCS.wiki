@@ -23,6 +23,11 @@ Currently, all tools are Fiji macros and suppose to run with the latest version 
 * [[Segment2D in ROI|Macro-Segment2D-in-ROI]]
 * [[Select ROI for Segmentation|Macro-Select-ROI-for-Segmentation]]
 
+**[[Image File Filter|Image-File-Filter]]**
+* [[ImageFileFilter Open List of Images|Macro-ImageFileFilter-Open-List-of-Images]]
+* [[ImageFileFilterRegEx Open List of Images|Macro-ImageFileFilterRegEx-Open-List-of-Images]]
+* [[ImageFileFilter Manual Counter|Macro-ImageFileFilter-Manual-Counter]]
+
 this wiki is under construction
 
 ### Access
