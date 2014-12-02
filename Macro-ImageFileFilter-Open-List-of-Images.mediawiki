@@ -25,7 +25,6 @@
 # A user action is required to confirm to open all filter files [[Image:Macro_ImageFileFilter_Open_List_of_Images_Dialog_2.png|Dialog “User Action”]]
 ## Don't open too many files at the same time (will take too much time and consumes a lot of memory)
 ## If you don't won't to proceed press 'Escape' (ESC) to quit the macro
-Window ‘Array’ and a dialog “Action Required” will open [[Image:Macro_Opera_Stack_Montage_for_Fish_fileList.png|“Array_ Action Required”]]
 # All images will be opened and 'Log' window will contain all file paths for documentation
 
 === Issues ===
