@@ -106,7 +106,7 @@ return returnedFileList;
 *** define text to be filtered in array filterStrings (default = 3, but can be extended)
 *** define filter type in array filterTerms ("include" = files containing this string will be kept in the list, "exclude" = files not containing this string will be filtered out of the list, "no filtering" = for this string filter is not applied)
 *** possible filter types are: "no filtering", "no filtering", "no filtering" (availableFilterTerms)
-*** to create a dialog/user interactivity use the this function in combination with the [[getDialogImageFileFilter|getDialogImageFileFilter]] 
+*** to create a dialog/user interactivity use the this function in combination with the [[Useful-Functions-for-Fiji-Macros#Opens_a_dialog_window_to_user_define_the_test_filters_setDialogImageFileFilter|setDialogImageFileFilter]] 
 ** copy/paste this at the beginning of the macro:
 <pre>
 var filterStrings = newArray("","","");                                      //pre-definition of strings to filter
@@ -147,7 +147,7 @@ return returnedFileList;
 * Dependencies (global variables):
 ** hints:
 *** set global variables to have default values
-*** see explanation of variables and filter [[Filter_a_list_of_filespaths_for_a_certain_stringtext_inside_the_path_getFilteredFileList|here]]
+*** see explanation of variables and filter [[Useful-Functions-for-Fiji-Macros#Filter_a_list_of_filespaths_for_a_certain_stringtext_inside_the_path_getFilteredFileList|here]]
 ** copy/paste this at the beginning of the macro:
 <pre>
 var fileExtension = ".tif";                                                  //pre-definition of extension
