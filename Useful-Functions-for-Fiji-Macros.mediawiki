@@ -6,7 +6,7 @@
 ** finding unique values in lists
 * All function here start with the name 'get' if the function returns a value or array
 * Copy & paste these functions at the and of your macro code and call them within your code
-Helpful for to open small subset of large image file list (e.g. from CellProfiler…)
+* For questions, bugs, requests... please contact stoeter at mpi-cbg.de 
 
 == Fiji functions ==
 === Header for section of functions ===
