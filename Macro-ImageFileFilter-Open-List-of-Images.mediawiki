@@ -33,7 +33,7 @@
 * would be nice to have additive filtering as well
 
 === Code ===
-The code you can find here.
+The code you can find [http://sites.imagej.net/TDS/plugins/Scripts/Plugins/TDS%20macros/ImageFileFilter/|here].
 link
 
 === Latest changes ===
