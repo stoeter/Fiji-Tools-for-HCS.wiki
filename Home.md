@@ -28,6 +28,9 @@ Currently, all tools are Fiji macros and suppose to run with the latest version 
 * [[ImageFileFilterRegEx Open List of Images|Macro-ImageFileFilterRegEx-Open-List-of-Images]]
 * [[ImageFileFilter Manual Counter|Macro-ImageFileFilter-Manual-Counter]]
 
+**[[Development & Code|Development-and-Code]]**
+* [[Useful Functions for Fiji Macros|Useful-Functions-for-Fiji-Macros]]
+
 this wiki is under construction
 
 ### Access
