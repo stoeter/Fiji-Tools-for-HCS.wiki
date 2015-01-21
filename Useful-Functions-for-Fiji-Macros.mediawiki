@@ -240,6 +240,42 @@ return returnedList;
 }
 </pre>
 <br>
+=== Find unique values in list (getUniqueArrayValues) ===
+* Input:
+** a list/array
+* Output:
+** a list/array of unique values
+* Dependencies (global variables):
+** copy/paste this at the beginning of the macro:
+<pre>
+var displayList = false;                                                     //shall array window be shown? 
+</pre>
+* Reports:
+** Log window: number of unique values found in list
+** Array window: all unique values  
+* The function:
+<pre>
+//function returnes the unique values of an array
+function getUniqueArrayValues(inputArray) {
+outputArray = newArray(inputArray[0]);		//outputArray stores unique values, here initioalitaion with first element of inputArray 
+for (i = 1; i < inputArray.length; i++) {
+	j = 0;									//counter for outputArray
+	valueUnique = true;						//as long as value was not found in array of unique values
+	while (valueUnique && (outputArray.length > j)) {   //as long as value was not found in array of unique values and end of array is not reached
+		if(outputArray[j] == inputArray[i]) {
+			valueUnique = false;			//if value was found in array of unique values stop while loop
+			} else {
+			j++;
+			}
+		}  //end while
+	if (valueUnique) outputArray = Array.concat(outputArray,inputArray[i]);  //if value was not found in array of unique values add it to the end of the array of unique values
+	}
+print(outputArray.length + " unique values found."); 
+if (displayList) {Array.show("List of " + outputArray.length + " unique values", outputArray);}	
+return outputArray;
+}
+</pre>
+<br>
 == Issues ==
 * make them available in Fiji by writing selected function of log or test window for copy paste
 
