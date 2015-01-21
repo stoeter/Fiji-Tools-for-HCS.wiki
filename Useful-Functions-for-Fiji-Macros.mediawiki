@@ -8,7 +8,7 @@
 * Copy & paste these functions at the and of your macro code and call them within your code
 * For questions, bugs, requests... please contact stoeter at mpi-cbg.de 
 
-== Fiji functions ==
+== Fiji functions for files/data input ==
 === Header for section of functions ===
 * Input:
 ** none
@@ -211,6 +211,7 @@ displayFileList = Dialog.getCheckbox();
 }
 </pre>
 <br>
+== Fiji functions for lists/arrays ==
 === Filter a list for a certain string/text (getFilteredList) ===
 * Input:
 ** a list/array
@@ -273,6 +274,44 @@ for (i = 1; i < inputArray.length; i++) {
 print(outputArray.length + " unique values found."); 
 if (displayList) {Array.show("List of " + outputArray.length + " unique values", outputArray);}	
 return outputArray;
+}
+</pre>
+<br>
+=== Find unique wells in file list of CV7000(getUniqueWellListCV7000) ===
+* Input:
+** a list/array of files/paths from CV7000
+* Output:
+** a list/array of unique wells
+* Dependencies (global variables):
+** copy/paste this at the beginning of the macro:
+<pre>
+var displayList = false;                                                         //shall array window be shown? 
+</pre>
+* Reports:
+** Log window: number of unique values found in list
+** Array window: all unique values  
+* The function:
+<pre>
+//function returnes the unique wells of an array of CV7000 files
+function getUniqueWellListCV7000(inputArray) {
+currentWell = substring(inputArray[0],lastIndexOf(inputArray[0],"_T00")-3,lastIndexOf(inputArray[0],"_T00"));   //first well found
+returnedWellList = newArray(currentWell);     //this list stores all unique wells found and is returned at the end of the function
+for (i = 1; i < inputArray.length; i++) {
+	j = 0;									//counter for returned well list
+	valueUnique = true;						//as long as value was not found in array of unique values
+	while (valueUnique && (returnedWellList.length > j)) {   //as long as value was not found in array of unique values and end of array is not reached
+		currentWell = substring(inputArray[i],lastIndexOf(inputArray[i],"_T00")-3,lastIndexOf(inputArray[i],"_T00"));
+		if(returnedWellList[j] == currentWell) {
+			valueUnique = false;			//if value was found in array of unique values stop while loop
+			} else {
+			j++;
+			}
+		}  //end while
+	if (valueUnique) returnedWellList = Array.concat(returnedWellList, currentWell);  //if value was not found in array of unique values add it to the end of the array of unique values
+	}
+print(returnedWellList.length + " wells found."); 
+if (displayList) {Array.show("List of " + returnedWellList.length + " unique wells", returnedWellList);}	
+return returnedWellList;
 }
 </pre>
 <br>
