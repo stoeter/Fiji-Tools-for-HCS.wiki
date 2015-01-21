@@ -64,6 +64,36 @@ return returnedFileList;
 }
 </pre>
 <br>
+=== Find all folders from a folder (getFolderList) ===
+* Input:
+** a path that will be searched for folders
+* Output:
+** an array with all found folders
+* Dependencies (global variables):
+** copy/paste this at the beginning of the macro:
+<pre>
+var displayFileList = false;                                                 //shall array window be shown? 
+</pre>
+* Reports:
+** Log window: number of found folders
+** Array window: all folders with complete paths that were found   
+* The function:
+<pre>
+//function get all folders from a folder
+function getFolderList(inputPathFunction) {
+fileListFunction = getFileList(inputPathFunction);  //read file list
+Array.sort(fileList);
+returnedFileList = newArray(0);     //this list stores all found files and is returned at the end of the function
+for (i=0; i < fileList.length; i++) {
+	if ((File.separator == "\\") && (endsWith(fileList[i], "/"))) fileList[i] = replace(fileList[i],"/",File.separator); //fix windows/Fiji File.separator bug
+	if (endsWith(fileList[i], File.separator))  returnedFileList = Array.concat(returnedFileList,fileList[i]);//if it is a folder
+	}
+print(returnedFileList.length + " folders were found."); 
+if (displayFileList) {Array.show("Found folders",returnedFileList);}	
+return returnedFileList;
+}
+</pre>
+<br>
 === Filter a list of files/paths for a certain file extension (getFileType) ===
 * Input:
 ** a list/array of files/paths
