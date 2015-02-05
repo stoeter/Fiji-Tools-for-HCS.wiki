@@ -277,7 +277,7 @@ return outputArray;
 }
 </pre>
 <br>
-=== Find unique wells in file list of CV7000(getUniqueWellListCV7000) ===
+=== Find unique wells in file list of CV7000 (getUniqueWellListCV7000) ===
 * Input:
 ** a list/array of files/paths from CV7000
 * Output:
@@ -316,7 +316,7 @@ return returnedWellList;
 </pre>
 <br>
 
-=== Find unique well fields in file list of CV7000(getUniqueWellFieldListCV7000) ===
+=== Find unique well fields in file list of CV7000 (getUniqueWellFieldListCV7000) ===
 * Input:
 ** a list/array of files/paths from CV7000
 * Output:
@@ -355,7 +355,7 @@ return returnedWellFieldList;
 </pre>
 <br>
 
-=== Find unique channels in file list of CV7000(getUniqueChannelListCV7000) ===
+=== Find unique channels in file list of CV7000 (getUniqueChannelListCV7000) ===
 * Input:
 ** a list/array of files/paths from CV7000
 * Output:
