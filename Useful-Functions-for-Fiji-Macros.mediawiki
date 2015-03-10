@@ -8,6 +8,8 @@
 * Copy & paste these functions at the and of your macro code and call them within your code
 * For questions, bugs, requests... please contact stoeter at mpi-cbg.de 
 
+* Test link: [link to macro](https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/File_Conversion/Macro_Olympus_.oib_to_.tif.ijm)
+
 == Fiji functions for files/data input ==
 === Header for section of functions ===
 * Input:
