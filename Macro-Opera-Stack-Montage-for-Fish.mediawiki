@@ -5,24 +5,24 @@
 === Configuration ===
 # Start the macro in Fiji under Plugins-> Tools for HCS->Fish Embryo Screen-> 
 # Macro Opera Stack Montage for Fish
-# Select the folder of Opera images (.flex; measurement folder!) [[Image:Fiji-Tools-for-HCS/imagesWiki/Macro_Opera_Stack_Montage_for_Fish_Input.png|Choose Input]]
-# Select the folder for result image (therein three subfolder will be generated) [[Image:Fiji-Tools-for-HCS/imagesWiki/Macro_Opera_Stack_Montage_for_Fish_Input.png|Choose Output]]
-# Dialog “Conditions” [[Image:Macro_Opera_Stack_Montage_for_Fish_Dialog_1.png|Dialog “Conditions”]]
+# Select the folder of Opera images (.flex; measurement folder!) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Opera_Stack_Montage_for_Fish_Input.png]]
+# Select the folder for result image (therein three subfolder will be generated) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Opera_Stack_Montage_for_Fish_Output.png]]
+# Dialog “Conditions” 
 ## Specify the image format from Opera. Fields have to be acquired in the order of appearance in the Montage (first columns, then rows) see details [[here|Fish Embryo Screening#Setting Sublayout for Opera]]
 ## Adjust numbers of images in Z, absolute number of fields per well, number of channels
-## Specify how to built the montage, e.g. 2 by 2 (note: row = y-, column = x-direction in image)
+## Specify how to built the montage, e.g. 2 by 2 (note: row = y-, column = x-direction in image)[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Opera_Stack_Montage_for_Fish_Dialog_1.png]]
 ## Check if background subtraction (see below) should be done and image will be rotated (counter-clockwise, to correct Opera internal rotation)
 ## If checked auto-fluorescence channel (third channel = ‘Channel 2’) will be subtracked from second channel (‘Channel 1’)
 ## check if RGB png images should be saved 
-# If background subtraction is chosen the dialog “Background subtraction parameters” will open [[Image:Macro_Opera_Stack_Montage_for_Fish_Dialog_2.png|“Background subtraction parameters”]]
+# If background subtraction is chosen the dialog “Background subtraction parameters” will open [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Opera_Stack_Montage_for_Fish_Dialog_2.png]]
 ## Rolling ball background subtraction will be applied (smaller radius for small objects, bigger radius for big objects)
 ## Enter radius for each channel (enter a 0 to not apply for a channel) 
-# If auto-fluorescence subtraction is chosen then dialog “Subtraction of auto-fluorescence image” will open [[Image:Macro_Opera_Stack_Montage_for_Fish_Dialog_3.png|“Subtraction of auto-fluorescence image”]]
+# If auto-fluorescence subtraction is chosen then dialog “Subtraction of auto-fluorescence image” will open 
 ## Select channel that will be subtracted (e.g ‘2.0’ = ‘Channel 2’ = third channel)
-## Select channel from which auto-fluorescence will be subtracted 
-# Window ‘Array’ and a dialog “Action Required” will open [[Image:Macro_Opera_Stack_Montage_for_Fish_fileList.png|“Array_ Action Required”]]
+## Select channel from which auto-fluorescence will be subtracted [[Image:Macro_Opera_Stack_Montage_for_Fish_Dialog_3.png|“Subtraction of auto-fluorescence image”]]
+# Window ‘Array’ and a dialog “Action Required” will open 
 ## Window ‘Array’ displays the files found
-## If you are done with the file list, press ‘OK’ to go on or ‘Escape’ to stop macro
+## If you are done with the file list, press ‘OK’ to go on or ‘Escape’ to stop macro[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Opera_Stack_Montage_for_Fish_fileList.png]]
 # File by file will be opened, re-arranged to a montage; this will be saved:
 ## .tif, raw image stacks stitched to montage per channel
 ## .tif, Z-projected images stitched to montage per channel
