@@ -1,0 +1,1 @@
+![Macro_Opera_Stack_Montage_for_Fish_Input]( Fiji-Tools-for-HCS/imagesWiki/Macro_Opera_Stack_Montage_for_Fish_Input.png )
