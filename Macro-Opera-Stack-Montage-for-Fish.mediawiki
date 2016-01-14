@@ -6,7 +6,7 @@
 # Start the macro in Fiji under Plugins-> Tools for HCS->Fish Embryo Screen-> 
 # Macro Opera Stack Montage for Fish
 # Select the folder of Opera images (.flex; measurement folder!) [[Image: Macro_Opera_Stack_Montage_for_Fish_Input.png|Choose Input”]]
-# Select the folder for result image (therein three subfolder will be generated) [[Image: Macro_Opera_Stack_Montage_for_Fish_Output.png|Choose Output”]]
+# Select the folder for result image (therein three subfolder will be generated) [[Image:Fiji-Tools-for-HCS/imagesWiki/Macro_Opera_Stack_Montage_for_Fish_Input.png|Choose Output]]
 # Dialog “Conditions” [[Image:Macro_Opera_Stack_Montage_for_Fish_Dialog_1.png|Dialog “Conditions”]]
 ## Specify the image format from Opera. Fields have to be acquired in the order of appearance in the Montage (first columns, then rows) see details [[here|Fish Embryo Screening#Setting Sublayout for Opera]]
 ## Adjust numbers of images in Z, absolute number of fields per well, number of channels
