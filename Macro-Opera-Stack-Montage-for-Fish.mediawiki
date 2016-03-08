@@ -35,7 +35,8 @@
 * Only works for Opera .flex files
 
 === Code ===
-The code you can find here.
+The code you can find [[here|https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/Fish_Embryo_Screen/Macro_Opera_Stack_Montage_for_Fish.ijm]]. 
+
 link
 
 === Latest changes ===
