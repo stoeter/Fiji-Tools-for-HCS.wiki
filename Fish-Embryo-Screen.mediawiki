@@ -13,7 +13,7 @@
 * Special order of field acquisition ([[Fish Embryo Screening#Setting Sublayout for Opera|details]])
 
 === The Fiji Macros ===
-* After image acquisition one needs to run [[three macros|https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/Fiji_Tools_for_HCS/Fish_Embryo_Screen/]] sequentially.
+* After image acquisition one needs to run [[three macros|https://github.com/stoeter/Fiji-Tools-for-HCS/tree/master/Fish_Embryo_Screen]] sequentially.
 # [[Macro-Opera-Stack-Montage-for-Fish|Opera Stack Montage for Fish]]
 ## This macro converts .flex into .tif, stiches fields, does Z-projection
 # [[Macro-Select-ROI-for-Segmentation|Select ROI for Segmentation]]
