@@ -1,65 +1,57 @@
-== How to add update site in Fiji? ==
+== How to add update site in Fiji manually? ==
 
 Following this description you will enable Fiji to use the 'Tools-for-HCS' as plugins.
 
 *go to the menue 'Help' and the Update Fiji command
-[[Image:Fiji_UpdateFiji.png‎|300px]]
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/updateSite/300px-Fiji_UpdateFiji.png]]
 <br>
 *click the button 'Manage update site' to add the 'Tools-for-HCS' update site
-[[Image:Fiji_UpdateFijiAdvandedMode.png|800px]]
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/updateSite/Fiji_UpdateFijiAdvandedMode.png]]
 <br>
 *click 'Add' and enter any name for the 'Tools-for-HCS' update site
 *enter URL: <pre>http://sites.imagej.net/TDS/</pre>
 *click somewhere and then 'Close'
-[[Image:Fiji_AddUpdateSite.png|700px]]
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/updateSite/700px-Fiji_AddUpdateSite.png]]
 
 <br>
 *you should see now 'Tools-for-HCS'/'TDS' scripts or macros to be updated
 *click 'Apply Changes'
 *to apply the updates go to 'Help'->'Refresh Menues'... or restart Fiji
-[[Image:Fiji_RefreshMenues.png|250px]]
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/updateSite/250px-Fiji_RefreshMenues.png]]
 
 <br>
 *the new installed 'Tools-for-HCS'/'TDS' macros/plugins can be accessed via 'Plugins'->'TDS macros'
-[[Image:Fiji_PluginsMacroTDS.png|350px]]
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/updateSite/350px-Fiji_PluginsMacroTDS.png]]
 
 <br>
 
 == How to upload macros/plugins for Fiji to 'Tools-for-HCS'/'TDS' (MPI-CBG) update site ==
 
 *this is for Fiji developers (macros or plugins)
-*send an email to stoeter at mpi-cbg.de and I will explain the access
+*first update you Fiji to the latest versions!
 
-*copy the script/macro (.ijm) that you developed here: <pre>../Fiji.app/plugins/Scripts/Plugins/TDS macros/</pre>
+*copy the script/macro (.ijm) that you developed here: <pre>../Fiji.app/plugins/Scripts/Plugins/Fiji-Tools-for-HCS/</pre>
 *make scripts available in the menue go to 'Help'->'Refresh Menues'... or restart Fiji (see above)
-[[Image:Fiji_FolderStructureMacros.png‎‎|600px]]
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/updateSite/600px-Fiji_FolderStructureMacros.png]]
 
 <br>
 *install the TDS update site as described above
 *go to the menue 'Help' and the Update Fiji command and click 'Advanced Mode'(see above)
 *Select from 'View Options:' 'View local-only files'
-[[Image:Fiji_UploadRemoveMacrosPlugins.png‎‎|600px]]
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/updateSite/600px-Fiji_UploadRemoveMacrosPlugins.png]]
 
 <br>
-*Select your scripts and change 'Local-only' to 'Upload it'
-*click 'Upload to server' and enter password (use password or ask stoeter at mpi-cbg.de)
-[[Image:Fiji_UploadRemoveMacrosPluginsPassword.png‎|300px]]
+*Select your scripts and change 'Local-only' to 'Upload to Tools-for-HSC'
+*click 'Apply Changes (Upload)' and enter password (use password or ask stoeter at mpi-cbg.de)
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/updateSite/300px-Fiji_UploadRemoveMacrosPluginsPassword.png]]
 
 <br>
-*now macro was loaded to Fiji plugin server, 'Upload Successfully'
-[[Image:Fiji_UploadRemoveMacrosPluginsSuccess.png‎|250px]]
+*now macro was loaded onto Fiji plugin server, 'Upload Successfully'
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/updateSite/250px-Fiji_UploadRemoveMacrosPluginsSuccess.png]]
 
 <br>
-*check that kind of scripts are available on the Fiji server here:<pre>http://sites.imagej.net/TDS/plugins/Scripts/Plugins/TDS%20macros/</pre>
-*...but, scripts are not installed yet on the server!!!
-[[Image:Fiji_UpdateSiteTDS.png‎|250px]]
-
-<br>
-*go to 'Update Fiji' and 'Advanced Mode'
-*select from 'View Options:' 'View files of the '[your name of TDS update site (see above)]' site'
-*select your scripts and change 'Keep as is' to 'Install it'
-*click 'Apply Changes', now macro was loaded to Fiji plugin server, 'Update Successfully' -> restart Fiji
-*(after restart you need 'Update Fiji')
+*check that kind of scripts are available on the Fiji server here:<pre>http://sites.imagej.net/TDS/plugins/Scripts/Plugins/Fiji-Tools-for-HCS/</pre>
+*scripts should be now available for download using Fiji updater!
 
 <br>
 *to remove your scripts from Fiji server and change to 'Make obsolete/Remove it'
