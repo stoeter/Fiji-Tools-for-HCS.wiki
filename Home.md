@@ -12,6 +12,9 @@ Currently, all tools are Fiji macros and suppose to run with the latest version 
  
 **Automated Microscope Tools**
 * [[ArrayScan RGB merger|Macro-ArrayScan-RGB-merger]]
+* [[CV7000 Image Stitcher|CV7000-Image-Stitcher]]
+* [[CV7000 Z-Projection|CV7000-Z-Projection]]
+* [[Opera Channel Splitter MaxProjection|Opera-Channel-Splitter-MaxProjection]]
 * [[Opera RGB merger|Macro-Opera-RGB-merger]]
 
 **File Conversion**
@@ -25,13 +28,14 @@ Currently, all tools are Fiji macros and suppose to run with the latest version 
 
 **[[Image File Filter|Image-File-Filter]]**
 * [[ImageFileFilter Open List of Images|Macro-ImageFileFilter-Open-List-of-Images]]
-* [[ImageFileFilterRegEx Open List of Images|Macro-ImageFileFilterRegEx-Open-List-of-Images]]
+* [[ImageFileFilterRegEx Open List of Images|Macro-ImageFileFilterRegEx-Open-List-of-Images]] (on ToDo list)
 * [[ImageFileFilter Manual Counter|Macro-ImageFileFilter-Manual-Counter]]
 
 **[[Development & Code|Development-and-Code]]**
+* [[Check Fiji Installation|Check-Fiji-Installation.ijm]]
 * [[Useful Functions for Fiji Macros|Useful-Functions-for-Fiji-Macros]]
 
-this wiki is under construction
+this wiki is still under construction (for quick questions send email to the email below...)
 
 ### Access
 Feel welcome to contact us (stoeter at mpi-cbg.de) if you want to contribute to this project, have suggestions, found bugs, or want to be able to edit the wiki (please login and notify stoeter at mpi-cbg.de so that editing permissions can be given). 
