@@ -19,10 +19,10 @@
 ## Enter radius for each channel (enter a 0 to not apply for a channel) 
 # If auto-fluorescence subtraction is chosen then dialog “Subtraction of auto-fluorescence image” will open 
 ## Select channel that will be subtracted (e.g ‘2.0’ = ‘Channel 2’ = third channel)
-## Select channel from which auto-fluorescence will be subtracted [[Image:Macro_Opera_Stack_Montage_for_Fish_Dialog_3.png|“Subtraction of auto-fluorescence image”]]
+## Select channel from which auto-fluorescence will be subtracted [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Opera_Stack_Montage_for_Fish_Dialog_3.png]]
 # Window ‘Array’ and a dialog “Action Required” will open 
 ## Window ‘Array’ displays the files found
-## If you are done with the file list, press ‘OK’ to go on or ‘Escape’ to stop macro[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Opera_Stack_Montage_for_Fish_fileList.png]]
+## If you are done with the file list, press ‘OK’ to go on or ‘Escape’ to stop macro [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Opera_Stack_Montage_for_Fish_fileList.png]]
 # File by file will be opened, re-arranged to a montage; this will be saved:
 ## .tif, raw image stacks stitched to montage per channel
 ## .tif, Z-projected images stitched to montage per channel
@@ -36,8 +36,6 @@
 
 === Code ===
 The code you can find [[here|https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/Fish_Embryo_Screen/Macro_Opera_Stack_Montage_for_Fish.ijm]]. 
-
-link
 
 === Latest changes ===
 * second release 14-10-2014: release with start of Fiji-Tools-for-HCS 
