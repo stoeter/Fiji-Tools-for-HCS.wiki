@@ -2,6 +2,7 @@
 * there was an old and discontinued collection of macros called "TDS macros" on the TDS update site
 * the new collection was rename to "Fiji-Tools-for-HCS" and contains all macros from previous collection
 * "Fiji-Tools-for-HCS" is devided into several application fields like Automated Microscope Tool, File Conversion, Fish Embryo Screen... 
+* the old "TDS macros" still can be found on the [http://sites.imagej.net/TDS/plugins/Scripts/Plugins/TDS%20macros/ Fiji update site]
 
 == Installation ==
 <br>
