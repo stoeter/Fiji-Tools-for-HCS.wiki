@@ -1,18 +1,16 @@
 = Installation guide for Fiji-Tools-for-HCS =
 * there was an old and discontinued collection of macros called "TDS macros" on the TDS update site
 * the new collection was rename to "Fiji-Tools-for-HCS" and contains all macros from previous collection
-* "Fiji-Tools-for-HCS" is devided into several application fields like Automated Microscope Tool, File Conversion, Fish Embryo Screen 
-
+* "Fiji-Tools-for-HCS" is devided into several application fields like Automated Microscope Tool, File Conversion, Fish Embryo Screen... 
 
 == Installation ==
 <br>
 * Download the latest version of [http://fiji.sc/Downloads Fiji] and install it on your computer.
-* Add the update site for Fiji-Tools-for-HCS. There is an easy (a) and a manual (b) way to do it:
+* Add the update site for Fiji-Tools-for-HCS. There is an easy (1.) and a manual (2.) way to do it:
 <br>
-a) general description on how to add update sites on [http://fiji.sc/How_to_follow_a_3rd_party_update_site Fiji website], then just check the TDS update site in the Fiji updater...
 [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/updateSite/FijiUpdateSiteTDS.PNG]]
 <br>
-b) How to add update site manually in Fiji? How to upload own macro/plugin to Tools-for-HCS update site? You will find [[How-to-add-an-update-site-in-Fiji|(old instruction page)]] with more details or mail to stoeter for more details... 
-<br>
+#) general description on how to add update sites on [http://fiji.sc/How_to_follow_a_3rd_party_update_site Fiji website], then just check the TDS update site in the Fiji updater... see above.
 
+#) How to add update site manually in Fiji? How to upload own macro/plugin to Tools-for-HCS update site? You will find [[How-to-add-an-update-site-in-Fiji|(old instruction page)]] with more details or mail to stoeter for more details... 
 <br>
