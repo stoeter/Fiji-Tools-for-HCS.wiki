@@ -35,7 +35,7 @@
 ** .png of segmentation channel with drawn ROI and segmentation outlines
 
 === Setting Sublayout for Opera ===
-* Choose fields next to each other that can be stitched later and save .sly on Opera
-* Opera starts in the middle and chooses positions from top to bottom, but fields must be in a special order for montage later [[Image:Fish_Embryo_Screening_sublayout_Opera.png|Opera sublayout file]]
-* Special order is needed: from top left to bottom right within the well (see example) ([[Image:Fish_Embryo_Screening_sublayout_xml.jpg|XML sublayout file]])
-* Manipulate the sublayout.sly file (is xml format) to obtain the right order of ‘points’ (see example) 
+* Choose fields next to each other that can be tiled later and save .sly on Opera
+* Opera starts in the middle and chooses positions from top to bottom, but fields must be in a special order for montage later
+* Special order is needed: from top left to bottom right within the well
+* Manipulate the sublayout.sly file (is xml format) to obtain the right order of ‘points’ ([[see example XML|https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/filesWiki/10x_04fields_1x4_GreinerSensoPlate384_sorted.sly]] and more [[Fish Embryo Screening#Setting Sublayout for Opera|details]])
