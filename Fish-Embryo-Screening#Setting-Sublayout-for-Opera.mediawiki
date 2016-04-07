@@ -1,0 +1,10 @@
+== Macro_Opera_Stack_Montage_for_Fish Test ==
+* This macro is part of the "Fish_Embryo_Screen" macro set.
+* This macro loads Opera images (.flex) and saves the montage of subsequent fields as .tif files. The macro can handle stacks and up to 4 channels. This macro does optionally an auto-fluorescence subtraction (Ch2-Ch3).
+
+=== Configuration ===
+# Start the macro in Fiji under Plugins-> Tools for HCS->Fish Embryo Screen-> 
+# Macro Opera Stack Montage for Fish
+# Select the folder of Opera images (.flex; measurement folder!) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Opera_Stack_Montage_for_Fish_Input.png]]
+# Select the folder for result image (therein three subfolder will be generated) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Opera_Stack_Montage_for_Fish_Output.png]]
+# Dialog “Conditions” 
