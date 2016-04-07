@@ -1,4 +1,4 @@
-== Macro_Opera_Stack_Montage_for_Fish ==
+== Macro Opera Stack Montage for Fish ==
 * This macro is part of the "Fish_Embryo_Screen" macro set.
 * This macro loads Opera images (.flex) and saves the montage of subsequent fields as .tif files. The macro can handle stacks and up to 4 channels. This macro does optionally an auto-fluorescence subtraction (Ch2-Ch3).
 
