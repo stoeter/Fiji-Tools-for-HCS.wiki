@@ -10,7 +10,7 @@
 * Opera images (.flex)
 * Z-stacks
 * Fields in well without gaps, so that fields can be stiched
-* Special order of field acquisition ([[Fish Embryo Screening#Setting Sublayout for Opera|details]])
+* Special order of field acquisition ([[Modification-of-Opera-Sublayout|details]])
 
 === The Fiji Macros ===
 * After image acquisition one needs to run [[three macros|https://github.com/stoeter/Fiji-Tools-for-HCS/tree/master/Fish_Embryo_Screen]] sequentially.
@@ -38,4 +38,4 @@
 * Choose fields next to each other that can be tiled later and save .sly on Opera
 * Opera starts in the middle and chooses positions from top to bottom, but fields must be in a special order for montage later
 * Special order is needed: from top left to bottom right within the well
-* Manipulate the sublayout.sly file (is xml format) to obtain the right order of ‘points’ ([[see example XML|https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/filesWiki/10x_04fields_1x4_GreinerSensoPlate384_sorted.sly]] and more [[Fish Embryo Screening#Setting Sublayout for Opera|details]])
+* Manipulate the sublayout.sly file (is xml format) to obtain the right order of ‘points’ ([[see example XML|https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/filesWiki/10x_04fields_1x4_GreinerSensoPlate384_sorted.sly]] and more [[Modification-of-Opera-Sublayout|details]])
