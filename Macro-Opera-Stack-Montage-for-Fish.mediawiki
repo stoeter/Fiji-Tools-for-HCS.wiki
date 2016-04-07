@@ -14,6 +14,7 @@
 ## Check if background subtraction (see below) should be done and image will be rotated (counter-clockwise, to correct Opera internal rotation)
 ## If checked auto-fluorescence channel (third channel = ‘Channel 2’) will be subtracked from second channel (‘Channel 1’)
 ## check if RGB png images should be saved 
+## hide images shuts off image display
 # If background subtraction is chosen the dialog “Background subtraction parameters” will open [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Opera_Stack_Montage_for_Fish_Dialog_2.png]]
 ## Rolling ball background subtraction will be applied (smaller radius for small objects, bigger radius for big objects)
 ## Enter radius for each channel (enter a 0 to not apply for a channel) 
@@ -39,3 +40,4 @@ The code you can find [[here|https://github.com/stoeter/Fiji-Tools-for-HCS/blob/
 
 === Latest changes ===
 * second release 14-10-2014: release with start of Fiji-Tools-for-HCS 
+* third release 29-02-2016: fix for channel selection, enabled options Dialog 1
