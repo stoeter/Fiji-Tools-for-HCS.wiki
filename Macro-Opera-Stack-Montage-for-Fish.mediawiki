@@ -8,7 +8,7 @@
 # Select the folder of Opera images (.flex; measurement folder!) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Opera_Stack_Montage_for_Fish_Input.png]]
 # Select the folder for result image (therein three subfolder will be generated) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Opera_Stack_Montage_for_Fish_Output.png]]
 # Dialog “Conditions” 
-## Specify the image format from Opera. Fields have to be acquired in the order of appearance in the Montage (first columns, then rows) see details [[here|Fish Embryo Screening#Setting Sublayout for Opera]]
+## Specify the image format from Opera. Fields have to be acquired in the order of appearance in the Montage (first columns, then rows) see [[Modification-of-Opera-Sublayout|details]]
 ## Adjust numbers of images in Z, absolute number of fields per well, number of channels
 ## Specify how to built the montage, e.g. 2 by 2 (note: row = y-, column = x-direction in image)[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Opera_Stack_Montage_for_Fish_Dialog_1.png]]
 ## Check if background subtraction (see below) should be done and image will be rotated (counter-clockwise, to correct Opera internal rotation)
