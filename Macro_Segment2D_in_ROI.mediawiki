@@ -15,8 +15,9 @@
 ## Define start well (macro can be run from that well number on) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Segment2D_in_ROI_Condition.png]] 
 # Select the channel to use for segmentation and analysis
 ## Tick the channels that suppose to be opened for segmentation and analysis
-## Specify a tag/text that must be present in the file/path name of the files that will be opened [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Segment2D_in_ROI_Select_Channel.png]]
+## Specify a tag/text that must be present in the file/path name of the files that will be opened 
 ## If Use previous segmentation is ticked all ROIs of the .zip will be used instead of a new segmentation in ROI 
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Segment2D_in_ROI_Select_Channel.png]]
 # Dialog “Which is segmentation channel?” 
 ## Select from before given tags/texts which one suppose to be the channel for segmentation
 # Window ‘Array’ and a dialog “Action Required” will open 
@@ -45,15 +46,14 @@
 ## Set a minimum size for allowed objects ([[check this|https://imagej.nih.gov/ij/docs/guide/146-30.html#toc-Subsection-30.2]])
 ## Set a maximum size for allowed objects ([[or check this|http://rsb.info.nih.gov/ij/docs/menus/analyze.html]])
 ## When all parameters are adjusted fine then press to OK to do segmentation and to go on
-## Optionally other channels will be measured with same segmentation
-## Macro will save a control image with segmentation outlines as .png (useful to check results)
-## Object list is saved as a .txt file with the tag "...manualROI_HSCcount.txt" (can be used for further analysis)
+# Optionally other channels will be measured with same segmentation
+# Macro will save a control image with segmentation outlines as .png (useful to check results)
+# Object list is saved as a .txt file with the tag "...manualROI_HSCcount.txt" (can be used for further analysis)
 
 ==== Show All Auto-Threshold Methods ====
 * See detailed description [[here|http://imagej.net/Auto_Threshold]]
 * 16 different algorithms are used and the results are diplayed as a montage
-# If show all auto threshold methods is ticked all segmentation method are displayed as a montage
-[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Segment2D_in_ROI_SegmentationMontage.png]]
+# If show all auto threshold methods is ticked all segmentation method are displayed as a montage [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Segment2D_in_ROI_SegmentationMontage.png]]
 # Check the numbering / name of the method on the website mentioned above
 # Zoom in compare the methods with the original image and find the method that gives the best result
 # Compare the windows "segmentation" or "Result of segmentation" with the original image to judge e.g. blurring and unsharp mask parameters 
@@ -63,11 +63,10 @@
 
 === Control Image and Optimization Strategies ===
 * After segmentation a control image with segmentation outlines is saved as .png and is optionally displayed
-[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Segment2D_in_ROI_Segmentation_ControlImage.png]]
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Segment2D_in_ROI_Segmentation_ControlImage.png]]
 # Check the segmentation outlines to judge if segmentation parameters were set correctly
 # Zoom in and maybe open original image to compare the details
-# Once you are done go on by clicking in window "OK to continue" OK button
-# [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Segment2D_in_ROI_Segmentation_ControlImage_Zoom.png]] The ROI is shown in the ROI Manager, but this window can be ignored 
+# Once you are done go on by clicking in window "OK to continue" OK button [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Segment2D_in_ROI_Segmentation_ControlImage_Zoom.png]]
 
 === More Advices for Optimizing Outcome of the Macro ===
 * Test several images
