@@ -22,9 +22,9 @@ Currently, all tools are Fiji macros and suppose to run with the latest version 
 * [[Olympus .oib to .tif|Macro-Olympus-.oib-to-.tif-]]
 
 **[[Fish Embryo Screen|Fish-Embryo-Screen]]**
-* [[Opera Stack Montage for Fish|Macro-Opera-Stack-Montage-for-Fish]]
-* [[Segment2D in ROI|Macro-Segment2D-in-ROI]]
-* [[Select ROI for Segmentation|Macro-Select-ROI-for-Segmentation]]
+* [[Opera Stack Montage for Fish|Macro_Opera_Stack_Montage_for_Fish]]
+* [[Segment2D in ROI|Macro_Segment2D_in_ROI]]
+* [[Select ROI for Segmentation|Macro_Select_ROI_for_Segmentation]]
 
 **[[Image File Filter|Image-File-Filter]]**
 * [[ImageFileFilter Open List of Images|Macro-ImageFileFilter-Open-List-of-Images]]
@@ -35,7 +35,7 @@ Currently, all tools are Fiji macros and suppose to run with the latest version 
 * [[Check Fiji Installation|Check-Fiji-Installation.ijm]]
 * [[Useful Functions for Fiji Macros|Useful-Functions-for-Fiji-Macros]]
 
-this wiki is still under construction (for quick questions send email to the email below...)
+this wiki is still under construction (for quick questions send email to the email address below...)
 
 ### Access
 Feel welcome to contact us (stoeter at mpi-cbg.de) if you want to contribute to this project, have suggestions, found bugs, or want to be able to edit the wiki (please login and notify stoeter at mpi-cbg.de so that editing permissions can be given). 
