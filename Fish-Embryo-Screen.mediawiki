@@ -14,11 +14,11 @@
 
 === The Fiji Macros ===
 * After image acquisition one needs to run [[three macros|https://github.com/stoeter/Fiji-Tools-for-HCS/tree/master/Fish_Embryo_Screen]] sequentially.
-# [[Macro-Opera-Stack-Montage-for-Fish|Opera Stack Montage for Fish]]
+# [[Macro_Opera_Stack_Montage_for_Fish|Opera Stack Montage for Fish]]
 ## This macro converts .flex into .tif, stiches fields, does Z-projection
-# [[Macro-Select-ROI-for-Segmentation|Select ROI for Segmentation]]
+# [[Macro_Select_ROI_for_Segmentation|Select ROI for Segmentation]]
 ## This macro allows to draw ROI for segmentation by the user
-# [[Macro-Segment2D-in-ROI|Segment2D in ROI]]
+# [[Macro_Segment2D_in_ROI|Segment2D in ROI]]
 ## This macro segments image within ROI and measures object properties
 
 === Final Data and Analysis ===
