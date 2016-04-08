@@ -1,0 +1,80 @@
+== Macro Segment2D in ROI ==
+* This macro is part of the "Fish_Embryo_Screen" macro set.
+* This macro loads Opera images (.tif, generated from Macro Opera Stack Montage for Fish) and ROIs (.zip, generated from Macro Select ROI for Segmentation) and does segmentation within the ROI in 2D. 
+* The user is enable to adjust several segmentation parameters within the macro, once they are optimized all images will be processed and segmented
+
+=== Configuration ===
+# Start the macro in Fiji under Plugins-> Fiji-Tools-for-HCS->Fish Embryo Screen-> 
+# Macro Segment2D in ROI
+# Select the folder of Opera images (.tif; 8-bit, usually Zmax folder) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Segment2D_in_ROI_Input_1.png]]
+# Select the folder of ROIs (usually same folder)
+# Select the folder for results of segmentation (.tif control image and .txt object data lists) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Segment2D_in_ROI_Output.png]]
+# Dialog “Conditions” 
+## Specify the image format (only tif images allowed, usually from previous macro for tiling Opera images). 
+## Adjust numbers of channels
+## Define start well (macro can be terminated and later continued from that well number on) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Segment2D_in_ROI_Condition.png]] 
+# Select the channel to use for segmentation and analysis
+## Tick the channels that suppose to be opened for segmentation and analysis
+## Specify a tag/text that must be present in the file/path name of the files that will be opened [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Segment2D_in_ROI_Select_Channel.png]]
+## If Use previous segmentation is ticked all ROIs of the .zip will be used instead of a new segmentation in ROI 
+# Dialog “Which is segmentation channel?” 
+## Select from before given tags/texts which one suppose to be the channel for segmentation
+# Window ‘Array’ and a dialog “Action Required” will open 
+## Window ‘Array’ displays the files found
+## If you are done with the file list, press ‘OK’ to go on or ‘Escape’ to stop macro [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Segment2D_in_ROI_fileList.png]]
+# File by file will be opened and the following options can be selected:
+## Analyse image? If unchecked, next image will be opened
+## Stay in manual mode? If unchecked, all following images will be analysed with the current segmentation parameters
+## Check final control image? If checked, the segmentation image will be displayed with the segmentation outlines
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Segment2D_in_ROI_AnalyseImage.png]]
+
+=== Setting Segmentation Parameters ===
+* The user has the possibiliy to adjust and verify several parameters for segmentation
+* These parameter are also written to the log file as a documentation
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Segment2D_in_ROI_Segmentation_Parameters.png]]
+# Adjust the segmentation parameter
+## The auto-threshold can be calculated from pixels in the ROI only or from all pixels of the image
+## [[Gaussian blur|https://imagej.nih.gov/ij/docs/guide/146-29.html#toc-Subsection-29.11]] smoothend the image and reduced noise (default = 1, big radius = very blurred, 0 = no blur)
+## [[Background subtraction|http://imagej.net/Image_Intensity_Processing#Rolling-Ball_background_correction]] reduces background intensity (default = 15, big radius = global background, 0 = no subtraction)
+## [[Unsharp mask|https://en.wikipedia.org/wiki/Unsharp_masking]] sharpens the enhances contrast (default = 5, big radius = big structures, 0 = no sharpening)
+## [[Unsharp mask|https://imagej.nih.gov/ij/docs/guide/146-29.html#toc-Subsection-29.11]] sharpens the enhances contrast (default = 0.4, weight = 1: maximal effect, 0 = no effect)
+## Auto-threshold method can be chosen from [[16 different methods|http://imagej.net/Auto_Threshold]]
+## If show all auto threshold methods is ticked...
+### the segmentation result of all method will calculated and displayed (see below) 
+### after closing that window and pressing ok, the macro will go back to this window
+## Set a minimum size for allowed objects ([[check this|https://imagej.nih.gov/ij/docs/guide/146-30.html#toc-Subsection-30.2]])
+## Set a maximum size for allowed objects ([[or check this|http://rsb.info.nih.gov/ij/docs/menus/analyze.html]])
+
+==== Setting Segmentation Parameters ====
+Once ROI is drawn go on by clicking in window "Select region (ROI)..." OK button
+# [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Select_ROI_for_Segmentation_ROImanager.png]] The ROI is shown in the ROI Manager, but this window can be ignored 
+# Specific annotation that is written to log file: Fish is dead? Need re-imaging? Flag? as free-text annotation
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Select_ROI_for_Segmentation_Annotate_Image.png]]
+
+=== Counting Objects Manually ===
+* If "Do manual counting?" option is selected in "Analyse image?" window manual counting is enabled before drawing ROI
+* Multi-point tool will be selected by default
+* Use zoom (+/-) and adjust brightness to display the image in the best way to count objects 
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Select_ROI_for_Segmentation_Counted_Objects_In_Image.png]]
+# Select as many objects by clicking in the image
+# Selected objects and their number will be displayed 
+# Once ROI is drawn go on by clicking in window "Select all object manually..." OK button
+# Window "..._points" will open with selected points on black image (could be used for merging or documentation)
+# Object list is saved as a .txt file with the tag "...manualHSCcount.txt" (can be used for further analysis)
+# The macro will continue with the drawing ROI mode (see above)  
+
+=== Output of the macro ===
+The macro produced the following outputs:
+# .zip, ROIs with the tag "ROIset" that can be loaded with the macro Macro_Segment2D_in_ROI.ijm
+# Log_*.txt, log file as text file with the processed images and manual annotations for each image (can be analysed further)
+# .txt, manually counted object list with the tag "manualHSCcount" (optionally, can be processed further) 
+# All parameters set in the script and the files that are saved will be printed in log window and a log file (.txt) with time stamp will be saved in result folder
+
+=== Issues ===
+* no issues
+
+=== Code ===
+The code you can find [[here|https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/Fish_Embryo_Screen/Macro_Select_ROI_for_Segmentation.ijm]]. 
+
+=== Latest changes ===
+* fifth release 07-04-2016: release with puplication of paper in JBS 
