@@ -37,9 +37,11 @@ Currently, all tools are Fiji macros and suppose to run with the latest version 
 
 this wiki is still under construction (for quick questions send email to the email address below...)
 
+### Code
+The macros and plugins are hosted here at [[GitHub|https://github.com/stoeter/Fiji-Tools-for-HCS.git]] and at [[ImageJ server|http://sites.imagej.net/TDS/plugins/Scripts/Plugins/Fiji-Tools-for-HCS/]].
+
 ### Access
 Feel welcome to contact us (stoeter at mpi-cbg.de) if you want to contribute to this project, have suggestions, found bugs, or want to be able to edit the wiki (please login and notify stoeter at mpi-cbg.de so that editing permissions can be given). 
-
 
 [[:Category:Input-Output|Input-Output]]
 [[:Category:Fish-Embryo-Screen|Fish-Embryo-Screen]]
