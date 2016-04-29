@@ -15,3 +15,11 @@
 
 #) How to add update site manually in Fiji? How to upload own macro/plugin to Tools-for-HCS update site? You will find [[How-to-add-an-update-site-in-Fiji|(old instruction page)]] with more details or mail to stoeter for more details... 
 <br>
+
+== Usage ==
+* Select under Fiji the plugins menue
+* Go all the way down the list to find Fiji-Tools-for-HCS in different catagories
+* Select the macro to run and follow the instructions or the macro help page in this Wiki
+* The macros are automatically updated with your Fiji updater
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/updateSite/Fiji-pluginMenue.png]]
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/updateSite/Fiji-Tools-for-HCS-macroMenue.png]]
