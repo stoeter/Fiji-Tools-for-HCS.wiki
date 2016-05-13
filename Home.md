@@ -13,11 +13,13 @@ Currently, all tools are Fiji macros and suppose to run with the latest version 
 **Automated Microscope Tools**
 * [[ArrayScan RGB merger|Macro-ArrayScan-RGB-merger]]
 * [[CV7000 Image Stitcher|CV7000-Image-Stitcher]]
+* [[CV7000 Create Plate Montage|CV7000-Create-Plate-Montage]]
 * [[CV7000 Z-Projection|Macro_CV7000_Z-Projection]]
 * [[Opera Channel Splitter MaxProjection|Opera-Channel-Splitter-MaxProjection]]
 * [[Opera RGB merger|Macro-Opera-RGB-merger]]
 
 **File Conversion**
+* [[Leica .lif to .tif|Macro-Leica-.lif-to-.tif]]
 * [[Leica .lsm to .tif|Macro-Leica-.lsm-to-.tif]]
 * [[Olympus .oib to .tif|Macro-Olympus-.oib-to-.tif-]]
 
