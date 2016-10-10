@@ -11,47 +11,49 @@
 # Select or create the folder for result image (z-projections, plots) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Many_Images_Input_2.png]]
 # Dialog “How many channels to analyse?” 
 ## Select the number of channels (or subsets) that should be analyses (maximun = 4).
-## Set the text added to the file names of the projections. [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Many_Images_Set_Analysis.png]]
+## Set the tag/text added to the file names of the projections. [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Many_Images_Set_Analysis.png]]
 ## Specify the radius for Gaussian blur applied on projections (0 = none, 10 = local, 200 = global).
-## Set the text added to the file names of the Gaussian blured image.
+## Set the tag/text added to the file names of the Gaussian blured image.
 ## Tick the checkbox if a fixed value should be subtracted as dark field.
 ### Specify the value subtracted as dark field.
 # Dialog “Configure channels search..."
-## The file search used regular expressions. https://en.wikipedia.org/wiki/Regular_expression
-## Define text that should be searched in the file path.
-## Specify what should be dont if this text is found in path
-### no filtering: nothing will be done
-### exclude: file containing this text will be excluded from all files found
-### include: only file are processed that contain this text
-## Up to 3 consecutive filters can be applied and the output of one filter is the input of the next filter. (Note that filters are applied consecutively and list are not additive (e.g. 1) include GFP, 2) include DAPI will not result in a file list containing file paths with GFP and DAPI)
-## If check file list is ticked windows with a file list after each filter will be displayd for trouble shooting.[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Z-Projection_FileLists.png]]
-# Dialog “Set projection type” 
-## Choose between six different z-projection types: Max Intensity, Sum Slices, Average Intensity, Min Intensity, Standard Deviation or Median
-## Select first (lowest) and last (highest) plane from entire stack to use for z-projection
-## Set batch mode to not display the processing of images [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Z-Projection_Dialog_Projection.png]]
-# Image sets are prcessed in the following order:
-## per well
-## per field
-## per channel
+## In this dialog you can define the file search for each channel.
+## The file search uses [[regular expressions|https://en.wikipedia.org/wiki/Regular_expression]]
+## For each channel (number od channels selected in previous dialog) to entrie have to be given:
+### a tag/text for channel that will be part of your projection file name.
+### a regular expression that will select for the projection all files fitting.
+## Tick the checkbox restrict number of images to select only a subset after the search (saves memory)
+### ...then another dialog will open
+# Dialog "Set image number restrictions:"
+## Define constrains of who many images should be opened for each projection.
+### starting number: 1 to open from the first image on, higher to skip first images... 
+### increment number: 1 to open every image, higher to open every second, third... image. 
+### total number: set maximum number of images to open (saves memory). 
 
-=== Log and List Windows ===
-# The log window will document all important information of the macro
+# What the macro will do: 
+## open all images for one channel that fit the regular expression and the restrictions
+## makes average (_AVG) and median (_MED) z-projection and saves them as .tif
+## subtracts the dark field value from the projections (if selected)
+## applies Gaussian blur
+## normalizes the image to an intensity of 10000 (actually a multiplication by a factor of 10000/maximum of image) 
+## saves blurred, normalized image as .tif
+## creates an intensity plot of the blurred, normalized image using a line from top-left to bottom-right 
+
+=== Log Window ===
+# The log window will document all important information of the macro:
 ## Input and output directories
-## Number of files that were found and fittet the filtering criteria
-## Defined filter text and method and number of file after each filterig
-## Number of wells, fields (and well field) and channels
-## Number of planes that are used and type of z-projection chosen
-## Each image path opened for a projection and path of the save z-projection [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Z-Projection_Log.png]]
-# In addition list windows are optionally opened to check the filtering process (see above)
-# Windows listing the well, fields, well fields and channel are also displayed [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Z-Projection_WellFieldChannelLists.png]]
-# The log window will be saves as a log file (.txt) with time stamp in the result folder
+## Number of files that were found and fittet the regular expression
+## Parameters set in the dialog
+## Factor that was used for normalization of image 
+## image file names are documentes as following
+### <resultPath>\<common image name><tag/text of the projection>_<number of images projected><tag/text for channel>_<projection type><tag/text for Gaussian blur><Gaussian radius>.tif [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Many_Images_Log.png]]
+# The log window will be saved as a log file (.txt) with time stamp in the result folder
 
 === Issues ===
-* Problems in no CV7000 file names are used like ..._G13_T0001F001L01A03Z01C01.tif (seach for "_T00")
-* Slow processing of file list due to ImageJ macro language of funtions -> re-write in Java
+* nothing yet
 
 === Code ===
-The code you can find [[here|https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/Automated_Microscope_Tools/Macro_CV7000_Image_Stitcher.ijm]]. 
+The code you can find [[here|https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/Automated_Microscope_Tools/Macro_CV7000_Create_Illumination_Correction_Images_From_Many_Images.ijm]]. 
 
 === Latest changes ===
-* sixth release 29-04-2016: fix bug in for non-CV7000 images, filtering correction images
+* second release 16-08-2016: moved from development status to official relased
