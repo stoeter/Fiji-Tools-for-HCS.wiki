@@ -12,9 +12,10 @@ Currently, all tools are Fiji macros and suppose to run with the latest version 
  
 **Automated Microscope Tools**
 * [[ArrayScan RGB merger|Macro-ArrayScan-RGB-merger]]
+* [[CV7000 Create Illumination Correction Images From Dye Images|CV7000-Create-Illumination-Correction-Images-From-Dye-Images]]
 * [[CV7000 Create Illumination Correction Images From Many Images|CV7000-Create-Illumination-Correction-Images-From-Many-Images]]
+* [[CV7000 Illumination Correction|CV7000-Illumination-Correction]]
 * [[CV7000 Create Plate Montage|CV7000-Create-Plate-Montage]]
-* [[CV7000 Create Illumination Correction|CV7000-Illumination-Correction]]
 * [[CV7000 Image Stitcher|CV7000-Image-Stitcher]]
 * [[CV7000 Z-Projection|Macro_CV7000_Z-Projection]]
 * [[Opera Channel Splitter MaxProjection|Opera-Channel-Splitter-MaxProjection]]
