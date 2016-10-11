@@ -38,6 +38,7 @@
 ## normalizes the image to an intensity of 10000 (actually a multiplication by a factor of 10000/maximum of image) 
 ## saves blurred, normalized image as .tif
 ## creates an intensity plot of the blurred, normalized image using a line from top-left to bottom-right 
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Many_Images_Image_Number_Restriction.png]]
 
 === Log Window ===
 # The log window will document all important information of the macro:
