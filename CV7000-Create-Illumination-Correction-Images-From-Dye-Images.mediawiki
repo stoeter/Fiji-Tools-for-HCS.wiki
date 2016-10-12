@@ -6,7 +6,14 @@
 === Configuration ===
 # Start the macro in Fiji under Plugins-> Tools for HCS->Automated Microscope Tools->Macro CV7000 Create Illumination Correction Images From Dye Images
 # Select the folder of (CV7000) images (.tif; measurement folder!) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Dye_Images_Input.png]]
-# Select or create the folder for result images (correction files for CV7000) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Many_Images_Output.png]]
+# Select or create the folder for result images (correction files for CV7000) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Dye_Images_Output.png]]
+# Dialog "Settings..."
+## Choose the type of aggregation/z-projection
+## Set a value that is subracted from the image as dark image (camera noise)
+## Set Gaussin radius for smoothing the z=projection
+## Set a threshold for ignoring low intensity images (no wrong dye) during loading of the dye images
+## If you want the CV7000 standard file naming then tick the box (e.g. SC_BP525-50_4x_M01_CH02.tif)
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Dye_Images_Dialog.png]]
 # The macro will identify dye images belonging to a certain channel and opens them in a stack 
 # The user needs to check the dye images and press 'OK' to go on...
 ## Use the slider at the window bottom to look at all images in stack
@@ -16,38 +23,30 @@
 [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Dye_Images_Interactive_Stack.png]]
 
 * What the macro will do:
-** Files containing text 'SC_BP' are searched and channels (e.g. CH01) will be associated with CV7000 filters (e.g. BP445-45). 
+** Files containing text 'SC_BP' are searched and channels (e.g. CH01) will be associated with CV7000 filters (e.g. BP445-45) fron the file names. 
 ** All images are opened and their median intensity is measured.
 ** Images with lower median intensity then given threshold are skipped/closed, the rest is added to a stack. 
-** The stack is displayed for user interactivity to check illumination quality and removal of bas images.
+** The stack is displayed for user interactivity to check illumination quality and removal of bad images.
 ** Then the stack is z-projected by the chosen method and projection is Gaussian blurred by the set value.
 ** From the blurred projection image the background is subtracted (dark field value)
-** Finally the image is normalized to an intensity of 10000 (actually a multiplication by a factor of 10000/maximum of image) 
-
-## open all images for one channel that fit the regular expression and the restrictions
-## makes average (_AVG) and median (_MED) z-projection and saves them as .tif
-## subtracts the dark field value from the projections (if selected)
-## applies Gaussian blur
-## normalizes the image to an intensity of 10000 (actually a multiplication by a factor of 10000/maximum of image) 
-## saves blurred, normalized image as .tif
-## creates an intensity plot of the blurred, normalized image using a line from top-left to bottom-right 
-[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Many_Images_Image_Number_Restriction.png]]
+** Finally the image is normalized to an intensity of 10000 (actually a multiplication by a factor of 10000/maximum of image) and saved
+** At the end the dark field image are loaded and the median intensity is saved to the log.
 
 === Log Window ===
 # The log window will document all important information of the macro:
 ## Input and output directories
-## Number of files that were found and fittet the regular expression
-## Parameters set in the dialog
-## Factor that was used for normalization of image 
-## image file names are documentes as following
-### <resultPath>\<common image name><tag/text of the projection>_<number of images projected><tag/text for channel>_<projection type><tag/text for Gaussian blur><Gaussian radius>.tif [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Many_Images_Log.png]]
+## Number of files that were found and channels that were found
+## Association of channel chosen in CV7000 software (e.g. CH01) and corresponding filter
+## Image median intensity and if they were chosen as dye image 
+## Normalization value/factor and image corection file name
+## Median intensity of dark field images
 # The log window will be saved as a log file (.txt) with time stamp in the result folder
 
 === Issues ===
 * nothing yet
 
 === Code ===
-The code you can find [[here|https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/Automated_Microscope_Tools/Macro_CV7000_Create_Illumination_Correction_Images_From_Many_Images.ijm]]. 
+The code you can find [[here|https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/Automated_Microscope_Tools/Macro_CV7000_Create_Illumination_Correction_Images_From_Dye_Images.ijm]]. 
 
 === Latest changes ===
-* second release 16-08-2016: moved from development status to official relased
+* third release 11-10-2016: moved from development status to official relased
