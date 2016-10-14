@@ -12,25 +12,30 @@
 ## Set a value that is subracted from the image as dark image (camera noise)
 ## Set Gaussin radius for smoothing the z=projection
 ## Set a threshold for ignoring low intensity images (no wrong dye) during loading of the dye images
-## If you want the CV7000 standard file naming then tick the box (e.g. SC_BP525-50_4x_M01_CH02.tif)
-[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Dye_Images_Dialog.png]]
+## If you want the CV7000 standard file naming then tick the box (e.g. SC_BP525-50_4x_M01_CH02.tif)[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Dye_Images_Dialog.png]]
 # The macro will identify dye images belonging to a certain channel and opens them in a stack 
 # The user needs to check the dye images and press 'OK' to go on...
 ## Use the slider at the window bottom to look at all images in stack
 ## Use the window Stack Sorter to manipulate the stack, e.g. delete the slide, sort by mean, ...
-## When the stack contains only images that should be used for calculating the illumination correction image then press 'OK'  
+## When the stack contains only images that should be used for calculating the illumination correction image then press 'OK' [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Dye_Images_Interactive_Stack.png]]
 # go on like this for the rest of the channels...
-[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Dye_Images_Interactive_Stack.png]]
 
-* What the macro will do:
-** Files containing text 'SC_BP' are searched and channels (e.g. CH01) will be associated with CV7000 filters (e.g. BP445-45) fron the file names. 
-** All images are opened and their median intensity is measured.
-** Images with lower median intensity then given threshold are skipped/closed, the rest is added to a stack. 
-** The stack is displayed for user interactivity to check illumination quality and removal of bad images.
-** Then the stack is z-projected by the chosen method and projection is Gaussian blurred by the set value.
-** From the blurred projection image the background is subtracted (dark field value)
-** Finally the image is normalized to an intensity of 10000 (actually a multiplication by a factor of 10000/maximum of image) and saved
-** At the end the dark field image are loaded and the median intensity is saved to the log.
+=== Hints ===
+* Try with the default settings, they should give a decent result.
+* Take at least 5 images to avoid positional artifacts.
+* Dont worry about some shading artifacts, dust, bubbles, ... too much (like displyed below). If you used the median for aggregating all images then those artifacts will not contribute to the final image!
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Dye_Images_Montage_Dye_Images.png]] 
+* The final image will look like this:
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Dye_Images_Image_Result.png]] 
+=== What the macro will do ===
+* Files containing text 'SC_BP' are searched and channels (e.g. CH01) will be associated with CV7000 filters (e.g. BP445-45) fron the file names. 
+* All images are opened and their median intensity is measured.
+* Images with lower median intensity then given threshold are skipped/closed, the rest is added to a stack. 
+* The stack is displayed for user interactivity to check illumination quality and removal of bad images.
+* Then the stack is z-projected by the chosen method and projection is Gaussian blurred by the set value.
+* From the blurred projection image the background is subtracted (dark field value)
+* Finally the image is normalized to an intensity of 10000 (actually a multiplication by a factor of 10000/maximum of image) and saved
+* At the end the dark field image are loaded and the median intensity is saved to the log.
 
 === Log Window ===
 # The log window will document all important information of the macro:
