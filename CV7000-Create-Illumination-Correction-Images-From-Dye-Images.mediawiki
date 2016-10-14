@@ -26,7 +26,8 @@
 * Dont worry about some shading artifacts, dust, bubbles, ... too much (like displyed below). If you used the median for aggregating all images then those artifacts will not contribute to the final image!
 [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Dye_Images_Montage_Dye_Images.png]] 
 * The final image will look like this:
-[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Dye_Images_Image_Result.png]] 
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Dye_Images_Result_Image.png]] 
+
 === What the macro will do ===
 * Files containing text 'SC_BP' are searched and channels (e.g. CH01) will be associated with CV7000 filters (e.g. BP445-45) fron the file names. 
 * All images are opened and their median intensity is measured.
