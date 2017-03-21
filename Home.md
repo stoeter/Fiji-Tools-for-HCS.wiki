@@ -12,22 +12,25 @@ Currently, all tools are Fiji macros and suppose to run with the latest version 
  
 **Automated Microscope Tools**
 * [[ArrayScan RGB merger|Macro-ArrayScan-RGB-merger]]
-* [[CV7000 Create Illumination Correction Images From Dye Images|CV7000-Create-Illumination-Correction-Images-From-Dye-Images]]
-* [[CV7000 Create Illumination Correction Images From Many Images|CV7000-Create-Illumination-Correction-Images-From-Many-Images]]
-* [[CV7000 Illumination Correction|CV7000-Illumination-Correction]]
-* [[CV7000 Create Plate Montage|CV7000-Create-Plate-Montage]]
-* [[CV7000 Image Stitcher|CV7000-Image-Stitcher]]
-* [[CV7000 Z-Projection|Macro_CV7000_Z-Projection]]
-* [[Opera Channel Splitter MaxProjection|Opera-Channel-Splitter-MaxProjection]]
+* [[CV7000 Create Illumination Correction Images From Dye Images|Macro-CV7000-Create-Illumination-Correction-Images-From-Dye-Images]]
+* [[CV7000 Create Illumination Correction Images From Many Images|Macro-CV7000-Create-Illumination-Correction-Images-From-Many-Images]]
+* [[CV7000 Illumination Correction|Macro-CV7000-Illumination-Correction]]
+* [[CV7000 Create Plate Montage|Macro-CV7000-Create-Plate-Montage]]
+* [[CV7000 Image Stitcher|Macro-CV7000-Image-Stitcher]]
+* [[CV7000 Make Time Lapse Movies|Macro-Make-Time-Lapse-Movies]]
+* [[CV7000 Z-Projection|Macro-CV7000-Z-Projection]]
+* [[Opera Channel Splitter MaxProjection|Macro-Opera-Channel-Splitter-MaxProjection]]
 * [[Opera RGB merger|Macro-Opera-RGB-merger]]
 
 **Cell Analysis Tools**
-* [[Line Scan Cells|Macro-Line-Scan-Cells-]]
+* [[Cell Classifier|Macro-Cell-Classifier]]
+* [[Line Scan Cells|Macro-Line-Scan-Cells]]
+* [[Line Scan 3D Cells|Macro-Line-Scan-3D-Cells]]
 
 **File Conversion**
 * [[Leica .lif to .tif|Macro-Leica-.lif-to-.tif]]
 * [[Leica .lsm to .tif|Macro-Leica-.lsm-to-.tif]]
-* [[Olympus .oib to .tif|Macro-Olympus-.oib-to-.tif-]]
+* [[Olympus .oib to .tif|Macro-Olympus-.oib-to-.tif]]
 
 **[[Fish Embryo Screen|Fish-Embryo-Screen]]**
 * [[Opera Stack Montage for Fish|Macro_Opera_Stack_Montage_for_Fish]]
@@ -40,7 +43,7 @@ Currently, all tools are Fiji macros and suppose to run with the latest version 
 * [[ImageFileFilter Manual Counter|Macro-ImageFileFilter-Manual-Counter]]
 
 **[[Development & Code|Development-and-Code]]**
-* [[Check Fiji Installation|Check-Fiji-Installation.ijm]]
+* [[Check Fiji Installation|Macro-Check-Fiji-Installation.ijm]]
 * [[Useful Functions for Fiji Macros|Useful-Functions-for-Fiji-Macros]]
 
 this wiki is still under construction (for quick questions send email to the email address below...)
