@@ -17,15 +17,15 @@ Currently, all tools are Fiji macros and suppose to run with the latest version 
 * [[CV7000 Illumination Correction|Macro-CV7000-Illumination-Correction]]
 * [[CV7000 Create Plate Montage|Macro-CV7000-Create-Plate-Montage]]
 * [[CV7000 Image Stitcher|Macro-CV7000-Image-Stitcher]]
-* [[CV7000 Make Time Lapse Movies|Macro-Make-Time-Lapse-Movies]]
-* [[CV7000 Z-Projection|Macro-CV7000-Z-Projection]]
+* [[CV7000 Make Time Lapse Movies|Make-Time-Lapse-Movies]]
+* [[CV7000 Z-Projection|CV7000-Z-Projection]]
 * [[Opera Channel Splitter MaxProjection|Macro-Opera-Channel-Splitter-MaxProjection]]
 * [[Opera RGB merger|Macro-Opera-RGB-merger]]
 
 **Cell Analysis Tools**
-* [[Cell Classifier|Macro-Cell-Classifier]]
-* [[Line Scan Cells|Macro-Line-Scan-Cells]]
-* [[Line Scan 3D Cells|Macro-Line-Scan-3D-Cells]]
+* [[Cell Classifier|Cell-Classifier]]
+* [[Line Scan Cells|Line-Scan-Cells]]
+* [[Line Scan 3D Cells|Line-Scan-3D-Cells]]
 
 **File Conversion**
 * [[Leica .lif to .tif|Macro-Leica-.lif-to-.tif]]
