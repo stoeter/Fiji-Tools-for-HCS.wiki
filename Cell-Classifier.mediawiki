@@ -89,7 +89,7 @@ The x and y coordinates can be used to link object classified here with this mac
 * Re-writing the Cell Counter plugin could allow to save classification model, class names, image paths etc. into the .xml file or into the result file
 
 === Code ===
-The code you can find [[here|https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/Automated_Microscope_Tools/Macro_CV7000_Image_Stitcher.ijm]]. 
+The code you can find [[here|https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/Cell_Analysis_Tools/Macro_Cell_Classifier.ijm]]. 
 
 === Latest changes ===
 * first release 17-03-2017: first release
