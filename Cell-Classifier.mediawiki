@@ -1,14 +1,13 @@
 == Macro Cell Classifier ==
 * This macro is part of the "Cell Analysis Tools" macro set.
 * This macro loads (segmented) images (.jpg or .png) and allows the user to classify different objects by clicking on the image.
-* This macro used the Cell Counter plugin from Fiji (Plugins -> Analyse -> Cell Counter)
+* This macro uses the Cell Counter plugin from Fiji (Plugins -> Analyse -> Cell Counter)
 * Using e.g. KNIME classified data from this macro can be combined with e.g. CellProfiler cell data for classification.
-* The macro allows to choose which and how to load images. Multiple are st
 
 === Configuration ===
 # Start the macro in Fiji under Plugins-> Tools for HCS->Cell Analysis Tools->Macro Cell Classifier
-# Select the folder with images (e.g. CellProfiler control images) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Z-Projection_Input.png]]
-# Select or create the folder for results (classified object list (.txt); classified objects (.xml); list of images that were loaded (.txt)) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Z-Projection_Output.png]]
+# Select the folder with images (e.g. CellProfiler control images) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Input.png]]
+# Select or create the folder for results (classified object list (.txt); classified objects (.xml); list of images that were loaded (.txt)) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Output.png]]
 # Dialog “Image File Filter...” 
 ## Leave as default will select .jpg images that contain the text "_T0001" (default from CV7000).
 ## Optionally specify the image file extension.
@@ -24,37 +23,37 @@
 ### per well (all images of one well -> e.g. multiple images with same phenotype, CV7000 image name only!)
 ### per field (all images of one fiels -> e.g. one image of different phenotypes, CV7000 image name only!)
 ### per well-field (image by image, CV7000 image name only!)
-### batch of images (number of images per batch -> e.g. per batch sorted by file name)[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Dialog_1.png]]
+### batch of images (number of images per batch -> e.g. per batch sorted by file name)[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Dialog_2.png]]
 ## If well, field or well-field was selected, unique values can be displyed in a separate window
 ## If batch of images was selected, the number of batches can be specified (this determins the number of images per batch)
 # Image sets are opened and collapes into a stack:
-## Image names can be seen in the line below the window name[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Opened_Image_Stack.png]]
+## Image names can be seen in the line below the window name [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Opened_Image_Stack.png]]
 ## File names were written into a text file "FileListGroup_....txt" in output folder
 ### This text file contains the group identifier, the slice in the stack and the image path and is important for analysis
 ## The 'Cell Counter' window opened
 ## The 'Interactive Instructions' window guides the user through the analysis (keep this open!)
-## The 'Action Required' window asks the users to pay attention if more than one Cell Counter windows are open (close the ones you dont need)
-# Click 'ok' to go on 
-## ...and the 'Action Required' window will ask you ...[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Action_Required_1.png]]
-### to press 'Initialize' that the Cell Counter can operate on the opened image(s)
-### to set up the classes in the Cell Counter
-### to follow the instructions in the 'Log' window [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Log_2_Instructions.png]]
+## The 'Action Required' window asks the users to pay attention if more than one Cell Counter windows are open (close the ones you dont need), click 'ok' to go on 
+# Initialize and Setup of Cell Counter
+## ...and the 'Action Required' window will ask you ... [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Action_Required_1.png]]
+## to press 'Initialize' that the Cell Counter can operate on the opened image(s) (Stack is renamed with prefix 'Counter Window - ') 
+## to set up the classes in the Cell Counter
+## to follow the instructions in the 'Log' window [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Log_2_Instructions.png]]
 ## Set up the Cell Counter with the help mentioned above, then click 'ok'
 ## In brief:
 ### give useful name to classes useing 'Rename'
 ### set the colors as you want using 'Options'
-### ATTENTION! always click 'ok', if you clicked 'cancel' restart Fiji to see that Option window again (bug)[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Cell_Counter_Setup.png]
+### ATTENTION! always click 'ok', if you clicked 'cancel' restart Fiji to see that Option window again (bug) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Cell_Counter_Setup.png]]
 ### see 'Chapter 1' in Log window for more details...
 # Classify Objects
 ## Follow the instructions of 'Chapter 2' in the Log window
 ## Select a class and do your classifications...
-## HINT: use the + and - keys to zoom in and out of the image[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Action_Required_2.png]]
-## Press 'ok' in the 'Action Required' window when you are done with the entire stack of images
+## HINT: use the + and - keys to zoom in and out of the image 
+## Press 'ok' in the 'Action Required' window when you are done with the entire stack of images [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Action_Required_2.png]]
 # Saving Classifications
-## Follow the instructions of 'Chapter 3' in the Log window[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Interactive_Instructions.png]
-## The window 'Interactive Instructions' let you mark/select the given file name
-## Copy/paste these file names to save the markers and the results
-## Press 'ok' in the 'Action Required' window when you are really done with saving markers and results[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Action_Required_3.png]
+## Follow the instructions of 'Chapter 3' in the Log window 
+## The window 'Interactive Instructions' let you mark/select the given file name [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Interactive_Instructions.png]]
+## Copy/paste these file names to save the markers and the results in output folder
+## Press 'ok' in the 'Action Required' window when you are really done with saving markers and results [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Action_Required_3.png]]
 ## After pressing 'ok' the images will be closed and the next batch will be loaded 
 
 === Log and List Windows ===
@@ -63,10 +62,24 @@
 ## Number of files that were found and fitted the filtering criteria
 ## Defined filter text and method and number of file after each filterig
 ## Number of wells, fields, well field or batches
-## Name of each opened image and file name of text file containing image path, group and slice in stack[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Log_1.png]]
+## Name of each opened image and file name of text file containing image path, group and slice in stack [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_Cell_Classifier_Log_1.png]]
 # In addition list windows are optionally opened to check the filtering process (see above)
 # Windows listing the well, fields, well fields and channel are also displayed optionally
 # The log window will be saved as a log file (.txt) with time stamp in the result folder or with a temp name
+
+=== Using the Results of this Macro ===
+Raw results are:
+# Result file with all object data class, x and y coordinates and slice in stack (no class name, no image name!)
+# The button 'Results' gives a summary of the objects in classes and slices (not used in this macro)
+# The images paths are written into the text file "FileListGroup_....txt" in output folder
+## In addition the group identifier and the slice in the stack are stored
+## Use this information to join with object result table base on group (from file name) and slice
+# It is useful to store manually the Cell Counter settings in a separate text file
+## classType as number to join with type in object result table
+## color as text to adjust manually later the Options if neccessary
+## class as text to specify the class name in the object table
+# The .xml data can be used to load the classified data points for the same image group again for reanalysis, continuation or validation (needs same image file name of group, e.g. Counter Window - ImageGroup_etc...) 
+The x and y coordinates can be used to link object classified here with this macro with other analysis data of these objects (e.g. from CellProfiler) using the k nearest neighbor (kNN) algorithm (e.g. in KNIME)  
 
 === Issues ===
 * Cell Counter seemed buggy in some aspects
