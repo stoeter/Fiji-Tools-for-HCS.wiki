@@ -1,0 +1,76 @@
+== Macro CV7000 Make Time Lapse Movies ==
+* This macro is part of the "Automated Microscope Tools" macro set.
+* This macro reads CV7000 images (.tif) of a time lapse measurement and creates movies as multi-page tif and/or AVI.
+* This macro can be used to put all images of a time lapse measurement into one or few files.
+
+=== Configuration ===
+# Start the macro in Fiji under Plugins->Tools for HCS->Automated Microscope Tools->Macro CV7000 Make Time Lapse Movies
+# Select the folder of (CV7000) images (.tif; measurement folder!) [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Make_Time_Lapse_Movies_Input.png]]
+# Select or create the folder for result images / movies [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Make_Time_Lapse_Movies_Output.png]]
+# Dialog “Image File Filter...”
+## Leave as default will select the first time point (T0001) for each position and well for extracting meta data. The groups of images will be loaded later differently.
+## Including "_T0001" will also ignore correction images of CV7000 automatically.
+## Define text that should be searched in the file path (e.g. "_B02_")
+## Specify what should be dont if this text is found in path
+### no filtering: nothing will be done
+### exclude: file containing this text will be excluded from all files found
+### include: only file are processed that contain this text
+## Up to 3 consecutive filters can be applied and the output of one filter is the input of the next filter. (Note that filters are applied consecutively and list are not additive (e.g. 1) include GFP, 2) include DAPI will not result in a file list containing file paths with GFP and DAPI)
+## If check file list is ticked windows with a file list after each filter will be displayd for trouble shooting.
+# Inspect the Log window...
+## All options settings in this macro are recorded to the log and save in result folder
+## Check the number of file are found for during filtering
+## Remember that only the first point of a movie series is listed (T0001)
+## Check the number of well fields (all imaging positions)
+## Check if the listed meta data is as expected (well field, acquisition number, time lines, time line acquisitions)
+## If there are problems check the "Display file lists" check box in previous dialog and go through the lists and click "OK" when you are done [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Make_Time_Lapse_Movies_Dialog_LogFileList.png]]
+# Dialog "Settings for movie generation"
+## Choose the file type to be saved for image series (.tif and/or .avi)
+### For .avi compression can be set to: no compression, JPEG or PNG
+### For .avi the number of frame per second can be set for a movie
+## Select the acquisition numbers that should be loaded for the image series 
+## Define how to treat multiple acqusition numbers:
+### "Keep separate files" will save images series of different acquisition numbers in separate files
+### "Concatenate as series" will add image series of different acquisition numbers and save them in one file
+### "Merge as channels" will save image series of different acquisitions as hyperstack file with color channels
+## Define how to treat multiple time lines:
+### "Ignore time lines": will not use time line meta data and all images are treated as one time line
+### "Process time lines separately": will save image series of different time lines in separate files
+## Tick check box to not display loading and procession of images
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Make_Time_Lapse_Movies_Dialog_MovieSettings.png]]
+
+=== Hints ===
+* Try with the default settings, and a single well (image filter for e.g. _B02_) to see if the macro does what you want
+* Check "Display file lists", go through the lists and also check the displayed meta data
+* Make sure that you understood the CV7000 file naming and meta data completely -> CV7000 file names 
+* Check the Log window when the macro is finish and see if the meta data / regex resembles your groups of image series [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Make_Time_Lapse_Movies_LogFinal.png]] 
+
+=== What the macro will do ===
+* First the image filter will find the first time point (T0001) of each group of image series
+* From these first time point all meta data available is extracted (e.g. well field, time line, etc.)
+* For all groups of well fields, time lines and acquisitions a regular expression is assembled
+* Using the regex a series of images will be loaded
+* If no images are found for a certain regular expression, the macro will ignore this and goes on
+* Several image series can be concatenated or merges as color hyperstack
+* Finally the image series are saves as .tif and/or as .avi intensity is saved to the log.
+
+=== Log Window ===
+# The log window will document all important information of the macro:
+## Input and output directories
+## Number of files that were found and number of well fields
+## Number of unique meta data found in file names (acquisition, time line, time line acquisition)
+## Save options and treatment or acquisitions and time lines
+## Group of meta data defining the regular expression
+## The regular expression used for loading image can be used manually in Fiji (File->Import->Image Sequence)
+## Name of saved files
+# The log window will be saved as a log file (.txt) with time stamp in the result folder
+
+=== Issues ===
+* how to deal with channels?
+* how to deal with more than one channel per acquisition?
+
+=== Code ===
+The code you can find [[here|https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/Automated_Microscope_Tools/Macro_CV7000_Make_Time_Lapse_Movies.ijm]]. 
+
+=== Latest changes ===
+* second release 27-03-2017: moved from development status to official relased
