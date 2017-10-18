@@ -29,7 +29,7 @@
 
 === Time Point vs Time Line ===
 
-[[Image:Yokogawa_CV7000_File_Names_TimePointsVsTimeLines.PNG|Time Point vs Time Line]]
+[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Yokogawa_CV7000_File_Names_TimePointsVsTimeLines.PNG|Time Point vs Time Line]]
 
 === Source ===
 taken from "Yokogawa Image File Information.pdf" documentation for CV7000
