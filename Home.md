@@ -11,16 +11,16 @@ Installation details [[here...|How-to-install-the-Fiji-Tools-for-HCS-in-Fiji]]
 Currently, all tools are Fiji macros and suppose to run with the latest version of Fiji. Plugins might be developed later. The macros "Fiji-Tools-for-HCS" are sorted into categories. Details you will find on each macro wiki site.<br>
  
 **Automated Microscope Tools**
-* [[ArrayScan RGB merger|Macro-ArrayScan-RGB-merger]]
-* [[CV7000 Create Illumination Correction Images From Dye Images|Macro-CV7000-Create-Illumination-Correction-Images-From-Dye-Images]]
-* [[CV7000 Create Illumination Correction Images From Many Images|Macro-CV7000-Create-Illumination-Correction-Images-From-Many-Images]]
-* [[CV7000 Illumination Correction|Macro-CV7000-Illumination-Correction]]
-* [[CV7000 Create Plate Montage|Macro-CV7000-Create-Plate-Montage]]
-* [[CV7000 Image Stitcher|Macro-CV7000-Image-Stitcher]]
-* [[CV7000 Make Time Lapse Movies|Make-Time-Lapse-Movies]]
-* [[CV7000 Z-Projection|CV7000-Z-Projection]]
-* [[Opera Channel Splitter MaxProjection|Macro-Opera-Channel-Splitter-MaxProjection]]
-* [[Opera RGB merger|Macro-Opera-RGB-merger]]
+* [[ArrayScan RGB merger|Macro_ArrayScan_RGB_merger]] (tbd)
+* [[CV7000 Create Illumination Correction Images From Dye Images|Macro_CV7000_Create_Illumination_Correction_Images_From_Dye_Images]]
+* [[CV7000 Create Illumination Correction Images From Many Images|Macro_CV7000_Create_Illumination_Correction_Images_From_Many_Images]]
+* [[CV7000 Illumination Correction|Macro_CV7000_Illumination_Correction]] (tbd)
+* [[CV7000 Create Plate Montage|Macro_CV7000_Create_Plate_Montage]] (tbd)
+* [[CV7000 Image Stitcher|Macro_CV7000_Image_Stitcher]] (tbd)
+* [[CV7000 Make Time Lapse Movies|Macro_CV7000_Make_Time_Lapse_Movies]]
+* [[CV7000 Z-Projection|Macro_CV7000_Z-Projection]]
+* [[Opera Channel Splitter MaxProjection|Macro_Opera_Channel_Splitter_MaxProjection]] (tbd)
+* [[Opera RGB merger|Macro_Opera_RGB_merger]] (tbd)
 
 **Cell Analysis Tools**
 * [[Cell Classifier|Cell-Classifier]]
