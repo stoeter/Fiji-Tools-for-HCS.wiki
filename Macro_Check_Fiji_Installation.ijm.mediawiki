@@ -1,0 +1,37 @@
+== Macro Check Fiji Installation ==
+* This macro get a couple of system settings and writes then to the log window
+* Installation detail of the Fiji installed will be also printed
+* This Information can be helpful for trouble shouting errors
+<br>
+=== Output ===
+* Fiji version:
+** :2.0.0-rc-61/1.51n
+* current memory:
+** :229195344
+* max memory:
+** :51280281600
+* free memory:
+** :218MB of 48904MB (<1%)
+* path to the plugins directory:
+** C:\Users\stoeter\AppData\Local\Programs\Fiji.app\plugins\
+* path to the macros directory:
+** C:\Users\stoeter\AppData\Local\Programs\Fiji.app\macros\
+* path to the luts directory:
+** C:\Users\stoeter\AppData\Local\Programs\Fiji.app\luts\
+* path to the directory that the active image was loaded from:
+* path to the ImageJ directory:
+** C:\Users\stoeter\AppData\Local\Programs\Fiji.app\
+* path to the directory that ImageJ was launched from:
+** C:\Users\stoeter\AppData\Local\Programs\Fiji.app\
+* path to users home directory:
+** C:\Users\stoeter\
+* path to the temporary directory:
+** C:\Users\stoeter\AppData\Local\Temp\
+* separator in paths:
+** \
+
+== Issues ==
+none yet
+
+== Latest changes ==
+* first release 02-09-2015
