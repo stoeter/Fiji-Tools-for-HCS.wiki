@@ -23,7 +23,7 @@ Currently, all tools are Fiji macros and suppose to run with the latest version 
 * [[Opera RGB merger|Macro_Opera_RGB_merger]] (tbd)
 
 **Cell Analysis Tools**
-* [[Cell Classifier|Cell-Classifier]]
+* [[Cell Classifier|Macro_Cell_Classifier]]
 * [[Line Scan Cells|Line-Scan-Cells]]
 * [[Line Scan 3D Cells|Line-Scan-3D-Cells]]
 
@@ -38,7 +38,7 @@ Currently, all tools are Fiji macros and suppose to run with the latest version 
 * [[Select ROI for Segmentation|Macro_Select_ROI_for_Segmentation]]
 
 **[[Image File Filter|Image-File-Filter]]**
-* [[ImageFileFilter Open List of Images|Macro-ImageFileFilter-Open-List-of-Images]]
+* [[ImageFileFilter Open List of Images|Macro_ImageFileFilter_Open_List_of_Images]]
 * [[ImageFileFilterRegEx Open List of Images|Macro-ImageFileFilterRegEx-Open-List-of-Images]] (on ToDo list)
 * [[ImageFileFilter Manual Counter|Macro-ImageFileFilter-Manual-Counter]]
 
