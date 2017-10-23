@@ -15,7 +15,7 @@
 
 === The Fiji Macros ===
 * These macros contain the Image File Filter Functions:
-# [[Macro-ImageFileFilter-Open-List-of-Images|ImageFileFilter Open List of Images]]
+# [[Macro_ImageFileFilter_Open_List_of_Images|ImageFileFilter Open List of Images]]
 ## This macro opens .tif from all subfolders after filtering file list for up to 3 user specified text
 # [[Macro-ImageFileFilterRegEx-Open-List-of-Images|ImageFileFilterRegEx Open List of Images]]
 ## This macro opens .tif from all subfolders after filtering file list using a user specified regular expression
