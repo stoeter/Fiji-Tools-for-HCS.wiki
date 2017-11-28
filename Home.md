@@ -8,7 +8,7 @@ To use the Fiji-Tools-for-HCS you need to install Fiji with the update site 'Fij
 Installation details [[here...|How-to-install-the-Fiji-Tools-for-HCS-in-Fiji]]
 
 ### Content Overview
-Currently, all tools are Fiji macros and suppose to run with the latest version of Fiji. Plugins might be developed later. The macros "Fiji-Tools-for-HCS" are sorted into categories. Details you will find on each macro wiki site.<br>
+Currently, all tools are Fiji macros (Imagej macro language) and suppose to run with the latest version of Fiji. A set of plugins (written in Java) is currently under development and suppose to extend the functionalities within the macro language. This plugin is called "[[FijiToolsForHCSplugin|https://github.com/stoeter/FijiToolsForHCSplugin/wiki]]". The macros "Fiji-Tools-for-HCS" are sorted into categories. Details you will find on each macro wiki site.<br>
  
 **Automated Microscope Tools**
 * [[ArrayScan RGB merger|Macro_ArrayScan_RGB_merger]] (tbd)
