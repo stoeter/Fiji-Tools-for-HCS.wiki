@@ -12,7 +12,10 @@
 ## Set a value that is subracted from the image as dark image (camera noise)
 ## Set Gaussin radius for smoothing the z=projection
 ## Set a threshold for ignoring low intensity images (no wrong dye) during loading of the dye images
-## If you want the CV7000 standard file naming then tick the box (e.g. SC_BP525-50_4x_M01_CH02.tif)[[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Dye_Images_Dialog.png]]
+## Choice for illumination file name: [[https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/imagesWiki/Macro_CV7000_Create_Illumination_Correction_Images_From_Dye_Images_Dialog.png]]
+### CV7000 standard file name in measurement folder (e.g. SC_BP525-50_4x_M01_CH02.tif)
+### CV7000 standard file name in "Condition" folder (e.g. BP525-50_4x_M01.tif)
+### File name with channel information
 # The macro will identify dye images belonging to a certain channel and opens them in a stack 
 # The user needs to check the dye images and press 'OK' to go on...
 ## Use the slider at the window bottom to look at all images in stack
