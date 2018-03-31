@@ -73,10 +73,12 @@
 # The log window will be saved as a log file (.txt) with time stamp in the result folder
 
 === Issues ===
+- selection of 4 acquisitions or channels will for "merge channels" will give an error
 
 === Code ===
 The code you can find [[here|https://github.com/stoeter/Fiji-Tools-for-HCS/blob/master/Automated_Microscope_Tools/Macro_CV7000_Make_Time_Lapse_Movies.ijm]]. 
 
 === Latest changes ===
+* fourth release 31-03-2018: bug fix: only one channel was processed
 * third release 14-11-2017: enabled the use of channels and contrasting for 8-bit convertion
 * second release 27-03-2017: moved from development status to official relased
